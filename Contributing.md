@@ -72,7 +72,7 @@ we get:
 
 # Contributions
 bare in mind everything here is PUBLIC, so do **not** share anything that is not public information etc.
-this is a standard GitHub repo, so can be cloned and copied by anyone. so all everything you provide here is in the public domain.
+this is a standard GitHub repo, so can be cloned and copied by anyone. so everything you submit here is in the public domain.
 
 note: whilst I (thetechnobear) do not retain any ownership over this wiki, as above its all public.
 please bare in mind, Ive spent quite a few hours editing and collating information here, so please don't just go and host it somewhere else.
