@@ -16,9 +16,6 @@ Input allow for input of both audio and cv signal from both the physical jacks a
 
 None
 
-|Name | Desc|
-|---|---|
-
 
 ## Outputs
 |Name | Desc|
