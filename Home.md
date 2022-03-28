@@ -1,1 +1,4 @@
-Welcome to the SSP wiki!
+
+
+# Information about the Percuassa SSP 
+[[Percussa-SSP|Percussa-SSP]]
