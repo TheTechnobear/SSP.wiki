@@ -18,7 +18,7 @@ please consider contributing to this effort...
 * [[LFO|LFO]] - Oscillator (both LFO and Audio rate) 
 * [[NOI|NOI]] - Noise Generator
 * [[PMM|PMM]] - Physical Modelled Membrane
-* [[SAM|SAM]] - Sample Oscillator
+* [[SAM|SAM]] - Eight track Sample Oscillator
 * [[WTO|WTO]] - Wavetable Oscillator
 
 ## Audio FX
