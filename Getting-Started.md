@@ -25,14 +25,25 @@ as of now, it is : [here](https://forum.percussa.com/t/update-23072019-multichan
 b) SYNTHOR updates
 
 these are very small, more frequent, and need to be install on the LATEST image (see above) 
-as of now it is : [here](https://forum.percussa.com/t/fix-28112020)
 
+as of now it is : [here](https://forum.percussa.com/t/fix-28112020)
 
 
 c) 3rd party plugins
 you may want to install other plugins, see modules for details.
 note: it is highly likely thee will only work with last SYNTHOR! 
 
+
+----
+# Important Note:
+The software is always moving forward, so things change...
+
+therefore, the following videos and resources, may show things **slightly** different from how you see on the latest version.
+however, the basic workflow and the knowledge they impart are still very useful, and you will find relevant even if it looks a bit different.
+
+
+
+-----
 # Videos
 
 ## Percussa
@@ -60,6 +71,7 @@ The [forum](https://forum.percussa.com) is THE place to get the latest software,
 
 ## Starter Tutorial document by community member "Riggar"
 https://forum.percussa.com/t/starter-tutorial-for-percussa-ssp
+
 
 
 
