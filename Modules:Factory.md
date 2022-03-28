@@ -11,7 +11,7 @@ These modules all exist as part of the main install and are internal to Synthor.
 * [[GRA|GRA]] - Granular
 * [[LFO|LFO]] - Oscillator (both LFO and Audio rate) 
 * [[NOI|NOI]] - Noise Generator
-* [[PMW|PWM]] - Physical Modelled Membrane
+* [[PMM|PMM]] - Physical Modelled Membrane
 * [[SAM|SAM]] - Sampler
 * [[WTO|WTO]] - Wavetable Oscillator
 
