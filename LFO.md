@@ -17,7 +17,7 @@ Oscillator (both LFO and Audio rate)
 
 |Name | Desc|
 |---|---|
-|Pitch|Pitch in v/oct|
+|Pitch|Pitch in v/oct. 1v = 8.39kHz|
 |Freq|Frequency as hz|
 |Amp|Attenuation/amplification of signal|
 |Phase|Start point of cycle|
