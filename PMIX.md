@@ -2,15 +2,11 @@
 
 a performance mixer for the Percussa SSP
 
-## Change Log
-1.4.1 release
-1.4.0 early access release - midi learn
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/PMIX](https://github.com/TheTechnobear/SSP/wiki/PMIX)
+* Forum - [https://forum.percussa.com/t/pmix-performance-mixer-by-thetechnobear](https://forum.percussa.com/t/pmix-performance-mixer-by-thetechnobear)
 
-1.3.1 release, re-write using new infra and ui
-1.3.0 early access release
-
-1.0.1 Show channels if channels are enabled/disabled
-1.0.0 Initial Release 
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
