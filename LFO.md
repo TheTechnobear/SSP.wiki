@@ -24,6 +24,6 @@ Oscillator (both LFO and Audio rate)
 |Sync|Synchonize LFO with primary tempo|
 
 ## Outputs
-|Name | Desc|
+|Name | Desc| Scale|
 |---|---|---|
 |LFO signal|Output |8.2Hz - 8.39kHz|
