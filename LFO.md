@@ -37,3 +37,9 @@ Oscillator (both LFO and Audio rate)
 
 ## Square wave
 [[images/squarewave.png]]
+
+TB Note: I believe this image is misleading..
+I need to double check but I thought the LFOs wave are NOT bandwidth limited (as is shown in this picture) , rather they are idealised/mathematical waveforms.
+this is why the are more suited to LFO that audio rate, since they will alias at higher frequencies.
+(if you remove this, then you can remove this comment too ;) ) 
+
