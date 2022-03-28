@@ -1,10 +1,15 @@
 These modules are create by Mark Harris (aka TheTechnobear) 
 
-the source is available at [https://github.com/TheTechnobear/SSP](https://github.com/TheTechnobear/SSP)
+the source code is available at [https://github.com/TheTechnobear/SSP](https://github.com/TheTechnobear/SSP)
+
 
 These are developed in TheTechnobear's free time, and provided for free.
 Please consider donating via his Ko-Fi if you find them useful : [https://ko-fi.com/thetechnobear](https://ko-fi.com/thetechnobear) 
 
+notes: 
+- these pages are now the 'official' documentation for these modules, the old readme notes are no more.
+- discussion on these modules, should be on the [official forum(https://forum.percussa.com), on the topic linked in each modules description.
+- this is a work in progress ;) 
 
 ## Installation
 All modules can be downloaded in a single download from here : [https://bit.ly/2JgSIrW](https://bit.ly/2JgSIrW)
