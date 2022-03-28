@@ -14,13 +14,15 @@ there are TWO parts to the software
 
 
 a) latest image
+
 this replaces the entire SD Card with a new OS installation, and is needed before the SYNTHOR install
-it is a large update - many gigabytes ;) 
+it is a large update - many gigabytes, but happen less frequently.
 
 as of now, it is : [here](https://forum.percussa.com/t/update-23072019-multichannel-usb-audio-cv-gate-trigger-streaming-update-input-and-output-module-simplifications-and-improvements)
 
 b) SYNTHOR updates
-these are very small, and need to be install on the LATEST image (see above) 
+
+these are very small, more frequent, and need to be install on the LATEST image (see above) 
 as of now it is : [here](https://forum.percussa.com/t/fix-28112020)
 
 
