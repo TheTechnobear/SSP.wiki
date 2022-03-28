@@ -26,11 +26,14 @@ this is very easy within a wiki using :
 ```
 [[My Subpage title|page-name]]
 ```
-eg. 
+from : 
+
 ```
 [[Contributing| Contributing]]
 ```
-creates
+
+we get: 
+
 [[Contributing| Contributing]]
 
 note: if its RED then this means the page does not exist yet, if you click on it, it will be created :) 
@@ -38,6 +41,7 @@ note: if its RED then this means the page does not exist yet, if you click on it
 ## Tables
 Tables are useful for formatting and are really easy to create
 
+from : 
 ```
 |Name |Description|Author| 
 |---|---|---|
@@ -45,7 +49,13 @@ Tables are useful for formatting and are really easy to create
 |circle|a cirle|Jill|
 |rectangle|a rectangle|Jens|
 ```
+we get: 
 
+|Name |Description|Author| 
+|---|---|---|
+|box|a box |Mark|
+|circle|a cirle|Jill|
+|rectangle|a rectangle|Jens|
 
 
 
