@@ -21,9 +21,6 @@ None
 ## Outputs
 None
 
-|Name | Desc|
-|---|---|
-
 
 # Notes
 The input signal is -1.0 to 1.0 (anything else will clip!) , and output is +/- 5v.
