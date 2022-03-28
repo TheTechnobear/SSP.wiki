@@ -16,7 +16,7 @@ Percussa Community Forum: [https://forum.percussa.com](https://forum.percussa.co
 
 [[Factory Modules|Modules:Factory]]
 
-[[TheTechnobear Modules|TheTechnobear-Modules]]
+[[TheTechnobear Modules|Modules:TheTechnobear]]
 
 
 
