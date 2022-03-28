@@ -23,6 +23,7 @@ the midi input device and channel is select in the system view (Left Shift+Right
 
 ## Change Log
 1.0.1 release
+
 1.0.0 early access release
 
 
