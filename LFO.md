@@ -26,4 +26,4 @@ Oscillator (both LFO and Audio rate)
 ## Outputs
 |Name | Desc|
 |---|---|
-|LFO signal|
+|LFO signal| 0 - 8.39kHz|
