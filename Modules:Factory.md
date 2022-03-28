@@ -36,3 +36,6 @@ These modules all exist as part of the main install and are internal to Synthor.
 * [[SWI|SWI]] - Switcher
 * [[VCA|VCA]] - Quad VCA
 
+
+## Demo 
+* [[QVCA|QVCA]] - Demo Plugin - Quad VCA
