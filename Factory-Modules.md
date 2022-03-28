@@ -1,5 +1,33 @@
 These modules all exist as part of the main install and are internal to Synthor.
 
 
+[[BUS|BUS]] - Bus module
+[[INP|INP]] - Input
+[[OUT|OUT]] - Output
+[[MIDI|MIDI]] - MIDI module (including MPE)
 
+[[GRA|GRA]] - Granular
+[[LFO|LFO]] - Oscillator (both LFO and Audio rate) 
+[[NOI|NOI]] - Noise Generator
+[[PMW|PWM]] - Physical Modelled Membrane
+[[SAM|SAM]] - Sampler
+[[WTO|WTO]] - Wavetable Oscillator
+
+[[SVF|SVF]] - State Variable Filter
+[[COM|COM]] - Comb filter
+[[DLY|DLY]] - Delay
+[[SDL|SDL]] - Simple delay
+[[BCR|BCR]] - Bit Crusher
+[[RVB|RVB]] - Reverb
+[[WS|WS]] -  Waveshaper
+
+[[DCG|DCG]] - DC gen
+[[EFL|EFL]] - Envelope follower
+[[ARP|ARP]] - Arpeggiator
+[[ENV|ENV]] - ADSR Envelope generator
+[[MAC|MAC]] - Macro module
+[[MTQ|MTQ]] - Microtonal Quantizer
+[[STE|STE]] - Step Seq
+[[SWI|SWI]] - Switcher
+[[VCA|VCA]] - Quad VCA
 
