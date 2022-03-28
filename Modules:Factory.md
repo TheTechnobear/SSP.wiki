@@ -1,5 +1,11 @@
 These modules all exist as part of the main install and are internal to Synthor.
 
+This is a work in progress.. some modules have more information than others.
+I (TheTechnobear) have linked to forum topics for each module where they exist, but many do not.
+however, Ive linked to a dummy page for now, in case they do get created.
+
+please consider contributing to this effort... 
+
 ## Input/Output Modules
 * [[BUS|BUS]] - Bus module
 * [[INP|INP]] - Input
