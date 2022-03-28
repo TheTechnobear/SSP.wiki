@@ -24,11 +24,11 @@ Oscillator (both LFO and Audio rate)
 |Sync|Synchonize LFO with primary tempo|
 
 ## Outputs
-|Name | Desc| Scale| Example|
+|Name | Desc| Scale| 
 |---|---|---|
 |Sn[1-24]|Sine wave |8.2Hz - 8.39kHz|
 |Sw[1-24]|Sawtooth wave |8.2Hz - 8.39kHz|
-|Sq[1-24]|Square wave |8.2Hz - 8.39kHz|![Default Square Wave](https://imgur.com/a/JcSINjr)|
+|Sq[1-24]|Square wave |8.2Hz - 8.39kHz|
 |Tr[1-24]|Triangle wave |8.2Hz - 8.39kHz|
 |-Sn[1-24]|Sine wave, inverted |8.2Hz - 8.39kHz|
 |-Sw[1-24]|Sawtooth wave, inverted |8.2Hz - 8.39kHz|
