@@ -1,6 +1,12 @@
 # attn : attenuator
 attenuator
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/ATTN](https://github.com/TheTechnobear/SSP/wiki/ATTN)
+* Forum - [https://forum.percussa.com/t/attn-by-thetechnobear](https://forum.percussa.com/t/attn-by-thetechnobear)
+
+
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
@@ -25,9 +31,8 @@ hint: this is why the slew exists ;)
 combined the general purpose is as a useful module to allow CV that is an assigned to an external controller, and changed via midi.
 
 ## Change Log
-1.0.1 release, only slew param not signal
-
-1.0.0 early access release
+* 1.0.1 release, only slew param not signal
+* 1.0.0 early access release
 
 
 
