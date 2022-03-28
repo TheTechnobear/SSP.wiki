@@ -2,9 +2,11 @@
 
 plts - an implementation of Mutable Instrument Plaits for the Percussa SSP.
 
-## Documentation 
+## Documentation
+This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/PLTS](https://github.com/TheTechnobear/SSP/wiki/PLTS)
 * Forum - [https://forum.percussa.com/t/plts-macro-oscillator-by-thetechnobear](https://forum.percussa.com/t/plts-macro-oscillator-by-thetechnobear)
+
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
