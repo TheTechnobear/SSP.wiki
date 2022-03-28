@@ -12,6 +12,7 @@ there are TWO parts to the software
 - the operating system aka 'image'
 - the 'application' you see, which is called SYNTHOR.
 
+- optionally, you can also install 3rd party plugins
 
 a) latest image
 
