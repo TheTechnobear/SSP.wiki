@@ -2,6 +2,12 @@
 
 swat is designed to be like the famous swiss army knife, a useful utility to bring out to solve your problems.
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/SWAT](https://github.com/TheTechnobear/SSP/wiki/SWAT)
+* Forum - [https://forum.percussa.com/t/swat-swiss-army-tool-by-thetecnobear](https://forum.percussa.com/t/wat-swiss-army-tool-by-thetecnobear)
+
+
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
