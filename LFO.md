@@ -17,7 +17,7 @@ Oscillator (both LFO and Audio rate)
 
 |Name | Desc| Scale|
 |---|---|---|
-|Pitch|Pitch in volts|-5v = 8.2Hz, 5v = 8.39kHz|
+|Pitch|Pitch in volts|-5v = 8.2Hz, +5v = 8.39kHz|
 |Freq|Frequency as hz|
 |Amp|Attenuation/amplification of signal|
 |Phase|Start point of cycle|
