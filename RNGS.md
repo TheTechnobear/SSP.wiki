@@ -56,26 +56,21 @@ Using at other sample rates will lead to incorrect pitch, and possible other odd
 ( the only solution would be downsample/upsampling but this is sub-optimal on a platform such as the SSP)
 
 ## Change Log
-1.4.1 release - note input transpose, fix pitch offset
-1.4.0 early access release - midi learn
-
-1.3.1 release, re-write using new infra and ui
-1.3.0 early access release
-
-1.2.1 Adjust for pitch cv changes
-1.2.0 requires new ssp firmware for vst sdk 2 !
+* 1.4.1 release - note input transpose, fix pitch offset
+* 1.4.0 early access release - midi learn
+* 1.3.1 release, re-write using new infra and ui
+* 1.3.0 early access release
+* 1.2.1 Adjust for pitch cv changes
+* 1.2.0 requires new ssp firmware for vst sdk 2 !
 auto detection of audio/strum/voct 
 mono capatibility
 ssp preset now stores/loads vst parameters
 pitch is now bipolar from 0.0f 
 clicking encoder resets values
-
 note: you will loose presets, as these are now stored in the SSP preset
-
-1.1.0 internal release only - code cleanup
-
-1.0.1 fix model persistence, add input gain, code re-org 
-1.0.0 Initial Release 
+* 1.1.0 internal release only - code cleanup
+* 1.0.1 fix model persistence, add input gain, code re-org 
+* 1.0.0 Initial Release 
 
 
 
