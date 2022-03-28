@@ -6,6 +6,9 @@ the source code is available at [https://github.com/TheTechnobear/SSP](https://g
 These are developed in TheTechnobear's free time, and provided for free.
 Please consider donating via his Ko-Fi if you find them useful : [https://ko-fi.com/thetechnobear](https://ko-fi.com/thetechnobear) 
 
+
+
+
 notes: 
 - these pages are now the 'official' documentation for these modules, the old readme notes are no more.
 - discussion on these modules, should be on the [official forum(https://forum.percussa.com), on the topic linked in each modules description.
@@ -16,6 +19,7 @@ All modules can be downloaded in a single download from here : [https://bit.ly/2
 
 then simply unzip, and copy the plugins to the plugins directory on your SSP SD Card.
 
+note: only the LATEST version of synthor is supported.
 
 ## Audio 
 * [[PLTS|PLTS]]  - an implementation of Mutable Instrument Plaits
