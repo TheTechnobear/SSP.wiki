@@ -2,6 +2,12 @@
 
 oscilloscope and data analyser 
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/DATA](https://github.com/TheTechnobear/SSP/wiki/DATA)
+* Forum - [https://forum.percussa.com/t/data-oscilloscope-data-analysis-by-thetechnobear/](https://forum.percussa.com/t/data-oscilloscope-data-analysis-by-thetechnobear/)
+
+
 ## Status 
 Released
 
