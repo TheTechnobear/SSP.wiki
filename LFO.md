@@ -42,4 +42,4 @@ eg. we can see this on a scope.
 [[images/squarewave.png]]
 
 
-(interestingly, they do NOT look like this on the scope... not enough scale?)
+(interestingly, they do NOT look like this on the internal scope... not enough scale?)
