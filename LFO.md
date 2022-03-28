@@ -19,7 +19,7 @@ Oscillator (both LFO and Audio rate)
 |---|---|
 |Pitch|Pitch in v/oct|
 |Freq|Frequency as hz|
-|Amp|Attenuation/amplification of input signal|
+|Amp|Attenuation/amplification of signal|
 |Phase|Start point of cycle|
 |Sync|Synchonize LFO with primary tempo|
 
