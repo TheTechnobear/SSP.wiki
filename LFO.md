@@ -35,11 +35,11 @@ Oscillator (both LFO and Audio rate)
 |-Sq[1-24]|Square wave, inverted |8.2Hz - 8.39kHz|
 |-Tr[1-24]|Triangle wave, inverted |8.2Hz - 8.39kHz|
 
-## Square wave
+## Notes
+The Square and Saw (aka Ramp) are bandwidth limited
+
+eg. we can see this on a scope.
 [[images/squarewave.png]]
 
-TB Note: I believe this image is misleading..
-I need to double check but I thought the LFOs wave are NOT bandwidth limited (as is shown in this picture) , rather they are idealised/mathematical waveforms.
-this is why the are more suited to LFO that audio rate, since they will alias at higher frequencies.
-(if you remove this, then you can remove this comment too ;) ) 
 
+(interestingly, they do NOT look like this on the scope... not enough scale?)
