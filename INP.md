@@ -24,3 +24,12 @@ None
 |Name | Desc|
 |---|---|
 |1-24|Output signal|
+
+
+# Notes
+The input signal on physical jacks is +/- 5v, and will output inside the SSP to -1.0 to + 1.0f
+(so we can see v/oct , 1v = 0.2) 
+
+USB interface could go outside this range, but remember that the SSP is seeing 1.0 as 5v, some other systems might expect +/- 10v.
+
+
