@@ -2,6 +2,12 @@
 
 sample and hold module with optional quantizer and tranposition
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/SHQ](https://github.com/TheTechnobear/SSP/wiki/SHQ)
+* Forum - [https://forum.percussa.com/t/hq-sample-hold-quantizer-by-thetechnobear](https://forum.percussa.com/t/hq-sample-hold-quantizer-by-thetechnobear)
+
+
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
