@@ -2,6 +2,11 @@
 
 a matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MMX4](https://github.com/TheTechnobear/SSP/wiki/MMX4)
+* Forum - [https://forum.percussa.com/t/mmx4-matrix-mixer-4-by-thetechnobear](https://forum.percussa.com/t/mmx4-matrix-mixer-4-by-thetechnobear)
+
 
 
 ## Developer: TheTechnobear
