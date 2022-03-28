@@ -1,5 +1,5 @@
 # Overview
-[[Home|Home]]
+## [[Home|Home]]
 
 # Modules
 ## [[Factory|Modules:Factory]]
