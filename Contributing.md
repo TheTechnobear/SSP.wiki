@@ -68,7 +68,13 @@ we get:
 |circle|a cirle|Jill|
 |rectangle|a rectangle|Jens|
 
+# Adding images
+please do NOT add images from other sources as links.. the issue with this is potentially they will break in the future.
 
+the 'correct' way to do this is to upload the image to this wiki repo (SSP.wiki), 
+this is a bit complicated, but is outlined nicely in [this post](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2) 
+
+alternatively, send me(thetechnobear) a PM on the percussa forum, and I can upload image for you.
 
 # Contributions
 bare in mind everything here is PUBLIC, so do **not** share anything that is not public information etc.
