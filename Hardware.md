@@ -1,5 +1,5 @@
 #### Size  
-60HP 35mm behind panel
+* 60HP 35mm behind panel
 
 #### Inputs/Outputs	
 * 16 in / 8 out via high quality AKM converters
