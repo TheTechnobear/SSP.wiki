@@ -4,6 +4,19 @@ The idea of this wiki is that anyone can contribute to it, and help improve the 
 
 This means you can help document the modules, or even add tips or general information about how to use the SSP.
 
+# What do you need to do?
+- you need to have a GitHub account to edit these pages - it's free :) 
+- you can then edit this pages in any browser
+- anyone can edit, any page, or create pages
+- editing is with a what-you-see-is-what-you-get editor, so easy to use.
+- 'advanced editing' is available using 'markdown' , 
+see tips below... but don't worry about this if you are new to it.
+- there is a 'editing history' for pages, so if you make mistakes we can correct it ;) 
+
+# Questions?
+If you have any questions about how to participate, or issues then please discuss on [this topic on the official Percussa forum](https://forum.percussa.com/t/community-documentation-wiki)
+
+IF something happens you are unsure about, e.g. you accidentally delete a page (please don't ;) ) , then PM me (TheTechnobear) on the forum, and I can 'retrieve it' (all page edits retain a history, so can be recovered) 
 
 
 # Style
@@ -12,8 +25,6 @@ Readers like to have a consistent style, so please try to maintain a similar str
 
 Please do not just add 'random' pages, it becomes very confusing for users.
 e.g. if you have a tip for a module, perhaps its better to discuss on the percussa forum, until it can 'fitted' into this wiki in a nice neat way.
-
-
 
 
 ## Tips
@@ -57,5 +68,13 @@ we get:
 |circle|a cirle|Jill|
 |rectangle|a rectangle|Jens|
 
+
+
+# Contributions
+bare in mind everything here is PUBLIC, so do **not** share anything that is not public information etc.
+this is a standard GitHub repo, so can be cloned and copied by anyone. so all everything you provide here is in the public domain.
+
+note: whilst I (thetechnobear) do not retain any ownership over this wiki, as above its all public.
+please bare in mind, Ive spent quite a few hours editing and collating information here, so please don't just go and host it somewhere else.
 
 
