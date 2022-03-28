@@ -2,6 +2,11 @@
 
 rngs - an implementation of Mutable Instrument Rings for the Percussa SSP.
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/RNGS](https://github.com/TheTechnobear/SSP/wiki/RNGS)
+* Forum - [https://forum.percussa.com/t/rngs-resonator-by-thetechnobear](https://forum.percussa.com/t/rngs-resonator-by-thetechnobear)
+
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
