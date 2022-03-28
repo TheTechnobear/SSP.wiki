@@ -23,7 +23,7 @@ please consider contributing to this effort...
 
 ## Audio FX
 
-* [[SVF|SVF]] - State Variable Filter
+* [[SVF|SVF]] - Quad State Variable Filter
 * [[COM|COM]] - Comb Filter
 * [[DLY|DLY]] - Stereo Delay
 * [[SDL|SDL]] - Simple Delay
@@ -32,7 +32,7 @@ please consider contributing to this effort...
 * [[WS|WS]] - Waveshaper
 
 ## Utility 
-* [[DCG|DCG]] - DC generator
+* [[DCG|DCG]] - DC voltage generator
 * [[EFL|EFL]] - Quad Envelope follower
 * [[ARP|ARP]] - Arpeggiator
 * [[ENV|ENV]] - ADSR Envelope generator
