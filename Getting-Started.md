@@ -35,7 +35,7 @@ note: it is highly likely thee will only work with last SYNTHOR!
 
 
 ----
-# Important Note:
+### Important Note:
 The software is always moving forward, so things change...
 
 therefore, the following videos and resources, may show things **slightly** different from how you see on the latest version.
@@ -46,19 +46,21 @@ however, the basic workflow and the knowledge they impart are still very useful,
 -----
 # Videos
 
+
 ## Percussa
 
 * [a demo of the SSP by Bert from Percussa](https://www.youtube.com/watch?v=ot9U0K30TNE&t=2s)
 
 ## MATTHS
-Matthew Hodson (aka [MATTHS](https://www.youtube.com/channel/UC3W9F21HExKg31MAsIJ0Vsg) ) did a series of livestreams for Percussa on the SSP 
+Matthew Hodson (aka [MATTHS](https://www.youtube.com/channel/UC3W9F21HExKg31MAsIJ0Vsg) ) did a series of 4 livestreams for Percussa on the SSP 
 
-* [Sample Playback and Internal Sequencing](https://www.youtube.com/watch?v=XIJKxfDJVcg)
-* [Synth Voices](https://www.youtube.com/watch?v=eRo7uQII6g0)
-* [Midi Control and Live Performance](https://www.youtube.com/watch?v=eeO8Y3zbjT0)
-* [External CV Modulation](https://www.youtube.com/watch?v=8_0MKAJQdLE)
+* [Part 1 - Sample Playback and Internal Sequencing](https://www.youtube.com/watch?v=XIJKxfDJVcg)
+* [Part 2 - Synth Voices](https://www.youtube.com/watch?v=eRo7uQII6g0)
+* [Part 3 - Midi Control and Live Performance](https://www.youtube.com/watch?v=eeO8Y3zbjT0)
+* [Part 4 - External CV Modulation](https://www.youtube.com/watch?v=8_0MKAJQdLE)
  
-note: the title above is indicative, they cover many topics :) 
+note: the titles above are indicative, these were livestreams so covered many topics, and answered questions posed at the time. I'd recommend going through each in turn.
+
 
 # Documentation
 
