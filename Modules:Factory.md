@@ -10,7 +10,7 @@ please consider contributing to this effort...
 * [[BUS|BUS]] - Bus module
 * [[INP|INP]] - Input
 * [[OUT|OUT]] - Output
-* [[MIDI|MIDI]] - MIDI module (including MPE)
+* [[MIDI|MIDI]] - MIDI input module
 
 ## Sound Generators
 
