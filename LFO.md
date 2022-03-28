@@ -26,4 +26,11 @@ Oscillator (both LFO and Audio rate)
 ## Outputs
 |Name | Desc| Scale|
 |---|---|---|
-|LFO signal|Sine, Sawtooth, Square, Triangle (inverted, non-inverted) |8.2Hz - 8.39kHz|
+|Sn[1-24]|Sine wave |8.2Hz - 8.39kHz|
+|Sw[1-24]|Sawtooth wave |8.2Hz - 8.39kHz|
+|Sq[1-24]|Square wave |8.2Hz - 8.39kHz|
+|Tr[1-24]|Triangle wave |8.2Hz - 8.39kHz|
+|-Sn[1-24]|Sine wave, inverted |8.2Hz - 8.39kHz|
+|-Sw[1-24]|Sawtooth wave, inverted |8.2Hz - 8.39kHz|
+|-Sq[1-24]|Square wave, inverted |8.2Hz - 8.39kHz|
+|-Tr[1-24]|Triangle wave, inverted |8.2Hz - 8.39kHz|
