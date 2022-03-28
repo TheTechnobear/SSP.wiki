@@ -15,6 +15,8 @@ Percussa Community Forum: [https://forum.percussa.com](https://forum.percussa.co
 
 [[TheTechnobear Modules|Modules:TheTechnobear]]
 
+# Contributing
+[[Contributing to this wiki|Contributing]]
 
 
 
