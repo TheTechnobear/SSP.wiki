@@ -26,4 +26,4 @@ Oscillator (both LFO and Audio rate)
 ## Outputs
 |Name | Desc| Scale|
 |---|---|---|
-|LFO signal|Output |8.2Hz - 8.39kHz|
+|LFO signal|Sine, Sawtooth, Square, Triangle (inverted, non-inverted) |8.2Hz - 8.39kHz|
