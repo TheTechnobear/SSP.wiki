@@ -14,31 +14,31 @@ please consider contributing to this effort...
 
 ## Sound Generators
 
-* [[GRA|GRA]] - Granular
+* [[GRA|GRA]] - Granular Oscillator
 * [[LFO|LFO]] - Oscillator (both LFO and Audio rate) 
 * [[NOI|NOI]] - Noise Generator
 * [[PMM|PMM]] - Physical Modelled Membrane
-* [[SAM|SAM]] - Sampler
+* [[SAM|SAM]] - Sample Oscillator
 * [[WTO|WTO]] - Wavetable Oscillator
 
 ## Audio FX
 
 * [[SVF|SVF]] - State Variable Filter
-* [[COM|COM]] - Comb filter
-* [[DLY|DLY]] - Delay
-* [[SDL|SDL]] - Simple delay
+* [[COM|COM]] - Comb Filter
+* [[DLY|DLY]] - Stereo Delay
+* [[SDL|SDL]] - Simple Delay
 * [[BCR|BCR]] - Bit Crusher
 * [[RVB|RVB]] - Reverb
-* [[WS|WS]] -  Waveshaper
+* [[WS|WS]] - Waveshaper
 
 ## Utility 
-* [[DCG|DCG]] - DC gen
-* [[EFL|EFL]] - Envelope follower
+* [[DCG|DCG]] - DC generator
+* [[EFL|EFL]] - Quad Envelope follower
 * [[ARP|ARP]] - Arpeggiator
 * [[ENV|ENV]] - ADSR Envelope generator
 * [[MAC|MAC]] - Macro module
 * [[MTQ|MTQ]] - Microtonal Quantizer
-* [[STE|STE]] - Step Seq
+* [[STE|STE]] - Step Sequencer
 * [[SWI|SWI]] - Switcher
 * [[VCA|VCA]] - Quad VCA
 
