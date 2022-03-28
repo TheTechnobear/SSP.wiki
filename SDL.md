@@ -1,4 +1,5 @@
 # Overview 
+Simple Delay
 
 ## Documentation
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/SDL](https://github.com/TheTechnobear/SSP/wiki/SDL)
@@ -7,19 +8,20 @@
 ## Parameters
 |Name | Desc|
 |---|---|
-| | |
+| Delay| Delay time|
 
 ## Inputs
 |Name | Desc|
 |---|---|
-| | |
+| In| Signal to delay|
+| Dly| Delay time |
 
 
 ## Outputs
 
 |Name | Desc|
 |---|---|
-| | |
+| Out | Output signal|
 
 
 ## Notes
