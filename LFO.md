@@ -35,4 +35,4 @@ Oscillator (both LFO and Audio rate)
 |-Sq[1-24]|Square wave, inverted |8.2Hz - 8.39kHz|
 |-Tr[1-24]|Triangle wave, inverted |8.2Hz - 8.39kHz|
 
-![test](https://imgur.com/a/JcSINjr)
+[[https://github.com/etotman/Percussa_images/blob/main/default%20square%20wave.png]]
