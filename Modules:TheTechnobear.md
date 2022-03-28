@@ -6,6 +6,12 @@ These are developed in TheTechnobear's free time, and provided for free.
 Please consider donating via his Ko-Fi if you find them useful : [https://ko-fi.com/thetechnobear](https://ko-fi.com/thetechnobear) 
 
 
+## Installation
+All modules can be downloaded in a single download from here : [https://bit.ly/2JgSIrW](https://bit.ly/2JgSIrW)
+
+then simply unzip, and copy the plugins to the plugins directory on your SSP SD Card.
+
+
 ## Audio 
 * [[PLTS|PLTS]]  - an implementation of Mutable Instrument Plaits
 * [[CLDS|CLDS]] - an implementation of Mutable Instrument Clouds
