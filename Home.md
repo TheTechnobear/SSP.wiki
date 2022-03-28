@@ -2,9 +2,6 @@
 
 Documentation for the Percussa SSP 
 
-# Information about the Percuassa SSP 
-[[Percussa-SSP|Percussa-SSP]]
-
 # Resources 
 
 Percussa Website : [https://www.percussa.com](https://www.percussa.com)
