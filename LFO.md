@@ -16,7 +16,7 @@ Oscillator (both LFO and Audio rate)
 ## Inputs
 
 |Name | Desc| Scale|
-|---|---|
+|---|---|---|
 |Pitch|Pitch in volts|5v = 8.39kHz|
 |Freq|Frequency as hz|
 |Amp|Attenuation/amplification of signal|
