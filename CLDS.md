@@ -2,6 +2,10 @@
 
 clds - an implementation of Mutable Instrument Clouds for the Percussa SSP.
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/CLDS](https://github.com/TheTechnobear/SSP/wiki/CLDS)
+* Forum - [https://forum.percussa.com/t/clds-texture-synthesizer-by-thetechnobear](https://forum.percussa.com/t/clds-texture-synthesizer-by-thetechnobear)
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
