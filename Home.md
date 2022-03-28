@@ -10,6 +10,8 @@ It is intended to supplement discussions that take place on the [official forum]
 
 This WIKI will become most valuable if YOU help improve it, so please see the Contribution section below for how you can help.
 
+discussions about this WIKI can be found on [this topic on the official forum](https://forum.percussa.com/t/community-documentation-wiki)
+
 
 # Resources 
 
@@ -25,7 +27,10 @@ Percussa Community Forum: [https://forum.percussa.com](https://forum.percussa.co
 [[TheTechnobear Modules|Modules:TheTechnobear]]
 
 # Contributing
-[[Contributing to this wiki|Contributing]]
+
+Please contribute to the improvement of this wiki....
+
+how? please check this topic :  [[Contributing to this wiki|Contributing]]
 
 
 
