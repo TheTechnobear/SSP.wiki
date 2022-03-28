@@ -2,6 +2,12 @@
 
 midi output 
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MTOT](https://github.com/TheTechnobear/SSP/wiki/MTOT)
+* Forum - [https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear](https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear)
+
+
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
@@ -36,9 +42,8 @@ new notes sent on gate change
 
 
 ## Change Log
-1.0.1 release
-
-1.0.0 early access release
+* 1.0.1 release
+* 1.0.0 early access release
 
 
 
