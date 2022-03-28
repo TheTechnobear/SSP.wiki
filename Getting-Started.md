@@ -6,7 +6,8 @@ This page details some information about how to get started with your new SSP :)
 Make sure you update your SSP software  ! 
 
 updates are always posted on the forum [here](https://forum.percussa.com/c/ssp-software-updates) 
-**Check for updates there, as this post MAY be out of date!**
+
+**Check for updates [there](https://forum.percussa.com/c/ssp-software-updates), as this post MAY be out of date!**
 
 there are TWO parts to the software
 - the operating system aka 'image'
