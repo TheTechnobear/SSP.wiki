@@ -2,6 +2,10 @@
 
 8 in / 8 out switch matrix
 
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MSW8](https://github.com/TheTechnobear/SSP/wiki/MSW8)
+* Forum - [https://forum.percussa.com/t/msw8-matrix-switch-8-by-thetechnobear](https://forum.percussa.com/t/msw8-matrix-switch-8-by-thetechnobear)
 
 
 
