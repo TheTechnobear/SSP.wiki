@@ -35,4 +35,4 @@ Oscillator (both LFO and Audio rate)
 |-Sq[1-24]|Square wave, inverted |8.2Hz - 8.39kHz|
 |-Tr[1-24]|Triangle wave, inverted |8.2Hz - 8.39kHz|
 
-![Default Square Wave](https://imgur.com/a/JcSINjr)
+![](https://imgur.com/a/JcSINjr)
