@@ -6,21 +6,55 @@ rngs - an implementation of Mutable Instrument Rings for the Percussa SSP.
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/RNGS](https://github.com/TheTechnobear/SSP/wiki/RNGS)
 * Forum - [https://forum.percussa.com/t/rngs-resonator-by-thetechnobear](https://forum.percussa.com/t/rngs-resonator-by-thetechnobear)
+* [Mutable Instruments Rings manual](https://mutable-instruments.net/modules/rings/manual/)
 
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
 
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Pitch| pitch offset +/-36 semis|
+|Structure| structure of resonator aka material,  see manual|
+|Brightness| brightness|
+|Damping| dampening|
+|Position| position exciter excites resonator|
+|Polyphony| number of voices|
+|Model| model to use, see manual|
+|In Gain| input gain for resonator for IN|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In| direct input to resonator|
+|V/Oct| pitch input v/oct for resonator|
+|Strum| Trig internal exciter|
+|FM| FM pitch input|
+|Structure| structure of resonator aka material,  see manual|
+|Bright| brightness|
+|Damp| dampening|
+|Pos| position exciter excites resonator|
+
+
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Odd| odd harmonics/main output signal if Even not connected|
+|Even| even harmonics|
+
+
 ## General Usage 
 
-The best source of information about this module is the Mutable Instruments Rings manual
-https://mutable-instruments.net/modules/rings/manual/
+The best source of information about this module is the [Mutable Instruments Rings manual](https://mutable-instruments.net/modules/rings/manual/)
 
 
-This document is based on the LATEST version of the plugin
-
-## Differences
+## Differences to hardware
 
 
 Generally, I've tried to make as close as possible to the hardware modules.
@@ -75,8 +109,6 @@ note: you will loose presets, as these are now stored in the SSP preset
 
 
 ## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 
 
 Mutable Instruments : https://www.mutable.com/ 
 Thanks to Emilie for sharing her code with the community.

@@ -6,19 +6,55 @@ plts - an implementation of Mutable Instrument Plaits for the Percussa SSP.
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/PLTS](https://github.com/TheTechnobear/SSP/wiki/PLTS)
 * Forum - [https://forum.percussa.com/t/plts-macro-oscillator-by-thetechnobear](https://forum.percussa.com/t/plts-macro-oscillator-by-thetechnobear)
+* [Mutable Instruments Plaits manual](https://mutable-instruments.net/modules/plaits/manual/)
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
 
 
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Pitch| pitch offset in semis|
+|Harmonics| Harmonic control, depends on model|
+|Timbre| Timbre control, depends on model|
+|Morph| Morph control, depends on model|
+|Model| Model to use for oscillator, many types, see manual|
+|FM Mod| attenuator for FM signal|
+|Timbre Mod| attenuator for Timbre signal|
+|Morph Mod| attenuator for Morph signal|
+|LPG| decay on internal LPG|
+|VCA| decay on internal VCA|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|V/Oct| pitch input v/oct|
+|Trig| Trig oscillator using internal vca|
+|Level| set level of output|
+|Harm| Harmonic control, depends on model|
+|Timbre| Timbre cv, dependent on Timbre Mod|
+|Morph| Morph cv, dependent on Timbre Mod|
+|FM| FM pitch input, dependent on FM Mod|
+|Model| Model to use for oscillator, many types, see manual|
+
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out| main output signal|
+|Aux| alternatives output signal|
+
+
+note: many of these parameters meaning vary depending upon model, see [Mutable Instruments Plaits manual](https://mutable-instruments.net/modules/plaits/manual/) for details
+
 ## General Usage 
 
-The best source of information about this module is the Mutable Instruments Rings manual
-https://mutable-instruments.net/modules/plaits/manual/
-
-
-This document is based on the LATEST version of the plugin
+The best source of information about this module is the [Mutable Instruments Plaits manual](https://mutable-instruments.net/modules/plaits/manual/)
 
 ## Tips
 
@@ -48,8 +84,6 @@ This is particular useful for percussive sounds, e.g. you can do a kick drums pi
 
 
 ## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 
 
 Mutable Instruments : https://www.mutable.com/ 
 Thanks to Emilie for sharing her code with the community.

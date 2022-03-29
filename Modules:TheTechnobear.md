@@ -30,6 +30,7 @@ note: only the LATEST version of synthor is supported.
 * [[MTIN|MTMI]] - a midi input module, which allows you to select midi device
 * [[MTMO|MTMO]] - a midi monitor, see what midi the SSP is receiving 
 * [[MTOT|MTOT]] - a module to allow you to send note and cc out to other midi devices
+* [[MTTR|MTTR]] - a module to create triggers from up to 8 midi notes 
 
 ## Mixing 
 * [[ATTN|ATTN]]- a very simple attenuator modulator with 16 inputs

@@ -1,6 +1,6 @@
 # Data : oscilloscope and data analyser 
 
-oscilloscope and data analyser 
+4 channeel oscilloscope and data analyser 
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
@@ -8,13 +8,41 @@ Note: This is the primary page for documentation on this modules
 * Forum - [https://forum.percussa.com/t/data-oscilloscope-data-analysis-by-thetechnobear/](https://forum.percussa.com/t/data-oscilloscope-data-analysis-by-thetechnobear/)
 
 
-## Status 
-Released
-
-
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
+
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Time|Time scale for plot , e.g 100ms = 1 cell on horzonal axis = 100ms|
+|Trig|Trig source to sync display|
+|Trig Lvl|Trig voltage level, crossing will freeze display|
+|Scale (4) | scale voltage level for display|
+|Offset (4) | offset voltage level for display|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In A-D|input signals|
+|Trig|optional trig input to sync display|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out A-D|pass thru of input signals|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Freeze|Freeze display|
+|Visible|Display signal|
+|AB X/Y|Display AB as X/Y plot|
+|CD X/Y|Display CD as X/Y plot|
+
 
 
 ## General Usage 
@@ -40,12 +68,6 @@ then a combination of either the Main Scope , or a pair of X/Y scope or Mini sco
 
 
 
-## Future plans
-I've lots of ideas for this plug-in, we could do things like spectrum analyser.
-also I'd like to have a function to allow user to select areas and get data readouts to compare values.
-
-
-
 ## Tips
 
 - unconnected inputs
@@ -54,6 +76,7 @@ will not appear on main scope.
 - scale/offset 
 using scale and offset, we can place different traces above/below each other.
 scale/offset are only used on main scope - x/y and mini scopes are unaffected.
+e.g scale them all by 0.25, and offset by -0.75, -0.25, 0.25, 0.75 , and we get 4 traces on top of one another. 
 
 
 - outputs
@@ -65,7 +88,3 @@ it should be noted, as with all SSP modules this may include a 1 buffer delay of
 * 1.0.1 early access release - midi learn,
 * 1.0.0 early access release
 
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

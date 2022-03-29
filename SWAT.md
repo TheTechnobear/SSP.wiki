@@ -13,10 +13,39 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Various|depends on algo|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|X 1-4|X input signals, usage depends on algo, see below|
+|Y 1-4|Y input signals, usage depends on algo, see below|
+|Z 1-4|Z input signals, usage depends on algo, see below|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out A 1-4|A output signals, usage depends on algo, see below|
+|Out B 1-4|B output signals, usage depends on algo, see below|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Left/Right|move between 4 instances|
+|AG+/-|change algo for instance|
+
+
+note: this is a generic module, so important to look at different algos... though there is help on the screen
+
 ## General Usage 
 
 The goal of SWAT is pretty open ended, its designed to be a plugin that I can extend quickly and easily.
-It's inspired by Expert Sleepers Disting (but shares no code etc...)
+It's inspired by Expert Sleepers Disting (but shares no code, or similar engines etc...)
 
 The plugin can run a variety of algorithms, that can do a variety of (unrelated) functions.
 
@@ -284,9 +313,3 @@ most important tip : read the help text on each algo, whilst inputs/outputs are 
 * 1.0.1 Adjust for pitch cv changes
 * 1.0.0 Initial Release 
 
-
-
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

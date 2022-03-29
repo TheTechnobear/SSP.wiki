@@ -1,6 +1,6 @@
 # mtin midi tools - midi input
 
-midi input
+midi input with selectable source, and v/oct with pitchbend
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
@@ -10,6 +10,30 @@ Note: This is the primary page for documentation on this modules
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
+
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|CC A-H|select CC number mapping|
+|PB Range|range of pitchbend in semis|
+
+## Inputs
+none
+
+## Outputs
+|Name | Desc|
+|---|---|
+|CV A-H|output CC signals|
+|V/Oct|pitch output v/oct included pitchbend|
+|Vel |velocity output|
+|Gate |gate output for note|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Slew CC|Slew aka smooth CC changes|
 
 
 ## General Usage 
@@ -52,7 +76,3 @@ not the first note.
 * 1.0.1 release
 * 1.0.0 early access release
 
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

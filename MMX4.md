@@ -14,24 +14,39 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
-## General Usage 
 
-This document is based on the LATEST version of the plugin
+## Parameters
+|Name | Desc|
+|---|---|
+|VCA 1-4 A-D|control voltage of matrix|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In 1-4 L/R|stereo input signals|
+|VCA 1-4 A-D|control voltage of matrix|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out A-D L/R|stereo input signals|
+
+
+
+## General Usage 
 
 A matrix mixer allows inputs to be mixed to multiple outputs.
 In the case of this plugin each input ( 1 - 4 ) is stereo, and also each output ( A - D).
 
-the user can mix with the parameters on the UI and also via CV.
+we then connect each input ( 1 - 4 ) to each output ( A - D ) using a VCA, which can be set either from the UI ( statically ) or via CV
 
 the mixing can be consider like a bipolar vca or attenuverter, so can also be used to invert signals (with negative vca)
-
 
 notes:
 - the 'level' is per input/output pair e.g.  2D, 3B 
 - all mixing is done at audio rate
 - the parameter vca value is **added** to any incoming vca cv
-
-
 
 
 ## Tips
@@ -67,15 +82,6 @@ whilst panning is not implemented, if you chain two mmx4 this is easy to achieve
 2R->2R  cv=-ve pan   -> 2R  vca2 -> 2R
 
 
-
-## Possible future updates
-Some ideas I have for improvements
-
-vca 'scaling' 
-there are a couple of different modes I see useful that do not use linear scaling
-exponential scale - convert the linear vca values into exponential, useful for audio levels
-pan law - if we want to cross fade, then things like cos/sin pan laws are often more useful than linear fading.
-
 ## Change Log
 * 1.4.1 release
 * 1.4.0 early access release - midi learn
@@ -84,7 +90,3 @@ pan law - if we want to cross fade, then things like cos/sin pan laws are often 
 * 1.0.0 Initial Release 
 
 
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

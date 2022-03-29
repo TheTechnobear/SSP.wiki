@@ -1,6 +1,6 @@
 # mtot midi tools - midi output
 
-midi output 
+This module allows output of midi notes and cc to a selected device.
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
@@ -11,6 +11,24 @@ Note: This is the primary page for documentation on this modules
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
+
+
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|CC A-H|select CC number mapping|
+|PB Range|range of pitchbend in semis|
+
+## Inputs
+|CV A-H|output CC signals|
+|V/Oct|pitch output v/oct included pitchbend|
+|Vel |velocity output|
+|Gate |gate output for note|
+
+## Outputs
+none
 
 
 ## General Usage 
@@ -45,8 +63,3 @@ new notes sent on gate change
 * 1.0.1 release
 * 1.0.0 early access release
 
-
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

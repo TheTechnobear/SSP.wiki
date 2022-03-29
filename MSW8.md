@@ -14,6 +14,32 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
+## Parameters
+|Name | Desc|
+|---|---|
+|In Sel|select input signal (1-8)|
+|Out Sel|select output signal (1-8)|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In 1-8|input signals|
+|InSel|select input signal (1-8)|
+|OutSel|select output signal (1-8)|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out A-H|output signals|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Active|only use active (connected) input and outputs|
+|Soft| soft switch, to avoid audio glitches... use for audio|
+
+
 ## General Usage 
 
 This plugin forms a signal switch matrix with user (and cv) selectable input and output.
@@ -77,8 +103,3 @@ note: This document is based on the LATEST version of the plugin
 * 1.3.1 release, re-write using new infra and ui
 * 1.3.0 early access release
 * 1.0.0 Initial Release 
-
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

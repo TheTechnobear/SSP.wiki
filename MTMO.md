@@ -1,6 +1,7 @@
 # mtmo midi tools - midi monitor
 
-midi monitor
+a simple midi monitor, displaying note, cc, aftertouch, channel pressure, clock
+
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
@@ -13,10 +14,20 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
+
+
+## Parameters
+none
+## Inputs
+none
+
+## Outputs
+none
+
+
 ## General Usage 
 
-a simple midi monitor.
-I display note, cc, aftertouch, channel pressure
+a simple midi monitor, displaying note, cc, aftertouch, channel pressure
 
 the clock indicator is ON, if the module detects clock messages
 
@@ -31,7 +42,3 @@ the midi input device and channel is select in the system view (Left Shift+Right
 * 1.0.0 early access release
 
 
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

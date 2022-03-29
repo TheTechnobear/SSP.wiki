@@ -1,0 +1,38 @@
+# mttr midi tools - midi triggers
+
+use midi notes to create cv trigger with velocity
+
+## Documentation
+Note: This is the primary page for documentation on this modules
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MTMI](https://github.com/TheTechnobear/SSP/wiki/MTMI)
+* Forum - [https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear](https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear)
+
+## Developer: TheTechnobear
+I develop these plugins for free, please consider supporting my efforts with a donation.
+https://ko-fi.com/thetechnobear
+
+
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Note A-H|Note for trigger|
+
+## Inputs
+none
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Trig A-H|output trigger|
+|Vel A-H|velocity output for trigger, from midi|
+
+
+## General Usage 
+
+
+
+## Change Log
+* 1.0.1 release
+* 1.0.0 early access release
+

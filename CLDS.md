@@ -6,21 +6,69 @@ clds - an implementation of Mutable Instrument Clouds for the Percussa SSP.
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/CLDS](https://github.com/TheTechnobear/SSP/wiki/CLDS)
 * Forum - [https://forum.percussa.com/t/clds-texture-synthesizer-by-thetechnobear](https://forum.percussa.com/t/clds-texture-synthesizer-by-thetechnobear)
+* Mutable Instruments Clouds manual](https://mutable-instruments.net/modules/clouds/manual/)
 
 ## Developer: TheTechnobear
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
 
 
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Pos| position in buffer for playback|
+|Size| size of buffer for playback|
+|Density| density of grains|
+|Texture| filtering of output|
+|Mix|Wet/Dry mix of output signal|
+|Spread|Stereo spread of grains|
+|Feedback|Feedback of signal into reverb|
+|Reverb|Reverb amount|
+|Pitch| pitch offset +/-48 semis|
+|Mode| mode of clouds e.g. granular, tape delay|
+|In Gain| gain on input signal|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In L/R| stereo input signal|
+|Trig| Trig grain|
+|V/Oct| pitch input v/oct|
+|Pos| position in buffer for playback|
+|Size| size of buffer for playback|
+|Density| density of grains|
+|Texture| filtering of output|
+|Freeze| freeze buffer, no recording|
+|Mix|Wet/Dry mix of output signal|
+|Spread|Stereo spread of grains|
+|Feedback|Feedback of signal into reverb|
+|Reverb|Reverb amount|
+
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out L/R| stereo output signal|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Freeze|Freeze input buffer|
+
+
+Note: 
+a full description of the above is found in the [Mutable Instruments Clouds manual](https://mutable-instruments.net/modules/clouds/manual/), 
+it should be noted that clouds varies the usage of the parameters/inputs depend on its 'mode'.
+
+
 ## General Usage 
 
-The best source of information about this module is the Mutable Instruments Clouds manual
-https://mutable-instruments.net/modules/clouds/manual/
-
-This document is based on the LATEST version of the plugin
+The best source of information about this module is the [Mutable Instruments Clouds manual](https://mutable-instruments.net/modules/clouds/manual/)
 
 
-## Differences
+## Differences to hardware module
 Generally, I've tried to make as close as possible to the hardware module.
 
 Clouds hardware runs at 32kHZ sample rate, clds runs on Percussa runs at 48kHz.

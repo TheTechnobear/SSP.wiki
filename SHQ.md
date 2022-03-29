@@ -12,6 +12,34 @@ Note: This is the primary page for documentation on this modules
 I develop these plugins for free, please consider supporting my efforts with a donation.
 https://ko-fi.com/thetechnobear
 
+
+## Parameters
+|Name | Desc|
+|---|---|
+|Scale|select scale, if quantized|
+|Root|select root of scale, if quantized|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In 1-4|input signal for S&H|
+|Trig 1-4|trigger output, and also s&h|
+|Scale|select scale, if quantized|
+|Root|select root of scale, if quantized|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out 1-4|output signal|
+|Trig 1-4|trigger output|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Quant|Quantize output or note|
+
+
 ## General Usage 
 
 SHQ is a quad sample and hold module with optional quantizing.
@@ -53,9 +81,3 @@ This in practice means that you can leave your oscillators tuned to A (default f
 * 1.3.0 early access release
 * 1.0.1 Adjust for pitch cv changes
 * 1.0.0 Initial Release 
-
-
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 

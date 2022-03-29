@@ -1,5 +1,5 @@
 # attn : attenuator
-attenuator
+a very simple attenuator modulator with 16 inputs and slew
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
@@ -12,6 +12,29 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
+## Parameters
+|Name | Desc|
+|---|---|
+|Attn A-P|attenuation for input|
+
+## Inputs
+
+|Name | Desc|
+|---|---|
+|In A-P|input signals|
+
+## Outputs
+|Name | Desc|
+|---|---|
+|Out A-P|output signals|
+
+## Buttons
+|Name | Desc|
+|---|---|
+|Slew|Slew signal on change|
+
+
+
 ## General Usage 
 
 a very simple attenuator modulator with 16 inputs.
@@ -20,7 +43,7 @@ why does it exist since, we already can attenuate both inputs and outputs.
 
 well it has 3 nice features:
 
-a) an unconnected input is normalled to 1.0 (or 5v)  - this means, the sliders act at a value
+a) an unconnected input is normalled to 1.0 (or 5v)  - this means, the sliders act at a value aka a voltage sources
 
 b) slewed values - you can optionally slew parameter changes
 
@@ -34,8 +57,3 @@ combined the general purpose is as a useful module to allow CV that is an assign
 * 1.0.1 release, only slew param not signal
 * 1.0.0 early access release
 
-
-
-## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 
