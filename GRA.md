@@ -68,3 +68,9 @@ stereo granular oscillator , include live recording
 
 
 # Notes
+
+
+# Tips 
+- Using [NrGr/GrDur effectively](https://forum.percussa.com/t/granular-crashes-each-use/819/19)
+
+
