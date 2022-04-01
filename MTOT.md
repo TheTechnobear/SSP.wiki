@@ -13,8 +13,6 @@ I develop these plugins for free, please consider supporting my efforts with a d
 https://ko-fi.com/thetechnobear
 
 
-
-
 ## Parameters
 |Name | Desc|
 |---|---|
@@ -40,12 +38,13 @@ hint: if OMNI is selected for channel, it will use channel 1
 
 ## Limitations
 
+changing presets : 
+the current SSP firmware, has a bug where it connects to the 'internal midi' device that is created when this module opens a midi device, this causes SSP to crash if you change presets.
+workaround: before switching presets, reconnect a physical midi device to the SSP or delete this module from the patch.
+fix: this is fixed in the next SSP firmware updated (currently not released) 
+
 do NOT use at audio rate, you'll almost certainly overrun a buffer, either on the ssp or your midi router/device ;)
 
-the SSP currently has an issue where it internally connects to the output device that is created  (argghh!)
-this means the MIDI module will cease to work.
-ALSO if you attempt to switch patches, you will get an ERROR
-the 'workaround' to this is before you switch patches is to reconnect a physical midi device to get the SSP to connect to that!
 
 I will be letting Percussa know of this issue, and hopefully a new release can fix this.
 
