@@ -8,7 +8,7 @@ Arpeggiator
 ## Parameters
 |Name | Desc|
 |---|---|
-| Step| step size?|
+| Step| This is the value that the arpeggiator adds to the input signal each time it advances a “step”|
 | Len| Length of arpeggiator e.g. num notes|
 | Ratio| Clock division / multiplication factor |
 
