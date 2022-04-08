@@ -26,7 +26,7 @@ Arpeggiator
 |---|---|
 | Out | pitch output  |
 | Gate | gate output  |
-| CI | no idea ? |
+| CI | Clock Multiplier Out |
 
 
 ## Notes
@@ -41,4 +41,5 @@ step/ratio ,
 I think once controls the pitch increase each time
 perhaps the other is length of gate output.
 
-no idea what CI is ;) 
+CI: the divided/multiplied clock created using the clock input, internally in the arpeggiator.
+[ARP Module](https://forum.percussa.com/t/update-30092018-new-arpeggiator-module-with-clock-multiplier-new-sample-browser/483)
