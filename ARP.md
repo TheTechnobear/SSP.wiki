@@ -37,6 +37,8 @@ then you get a new pitch and gate output.
 
 length is the number of notes
 
+Step: Can be both positive for a climbing arpeggio or negative for a falling arpeggio. The output of the arpeggiator will wrap around, which means that if the arpeggio is long enough to “clip” the signal it will wrap around and show up at the bottom of the signal.
+
 step/ratio , 
 I think once controls the pitch increase each time
 perhaps the other is length of gate output.
