@@ -10,7 +10,7 @@ Arpeggiator
 |---|---|
 | Step| step size?|
 | Len| Length of arpeggiator e.g. num notes|
-| Ratio| ?|
+| Ratio| Clock division / multiplication factor |
 
 ## Inputs
 |Name | Desc|
