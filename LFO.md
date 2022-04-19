@@ -15,33 +15,26 @@ Oscillator (both LFO and Audio rate)
 
 ## Inputs
 
-|Name | Desc| Scale|
+|Name | Desc|
 |---|---|---|
-|Pitch|Pitch in v/oct| 0v = C5 , -5v = 8.2Hz, +5v = 8.39kHz|
+|Pitch|Pitch in v/oct, 0 = C5|
 |Freq|Frequency as hz|
 |Amp|Attenuation/amplification of signal|
 |Phase|Start point of cycle|
 |Sync|Synchonize LFO with primary tempo|
 
 ## Outputs
-|Name | Desc| Scale via Pitch|
+|Name | Desc |
 |---|---|---|
-|Sn[1-24]|Sine wave |8.2Hz - 8.39kHz|
-|Sw[1-24]|Sawtooth wave |8.2Hz - 8.39kHz|
-|Sq[1-24]|Square wave |8.2Hz - 8.39kHz|
-|Tr[1-24]|Triangle wave |8.2Hz - 8.39kHz|
-|-Sn[1-24]|Sine wave, inverted |8.2Hz - 8.39kHz|
-|-Sw[1-24]|Sawtooth wave, inverted |8.2Hz - 8.39kHz|
-|-Sq[1-24]|Square wave, inverted |8.2Hz - 8.39kHz|
-|-Tr[1-24]|Triangle wave, inverted |8.2Hz - 8.39kHz|
+|Sn[1-24]|Sine wave |
+|Sw[1-24]|Sawtooth wave |
+|Sq[1-24]|Square wave |
+|Tr[1-24]|Triangle wave |
+|-Sn[1-24]|Sine wave, inverted |
+|-Sw[1-24]|Sawtooth wave, inverted |
+|-Sq[1-24]|Square wave, inverted |
+|-Tr[1-24]|Triangle wave, inverted |
 
 ## Notes
 Waveforms are NOT bandlimited this means they may alias at high frequencies.
 you can use a filter to help here... or use PLTS which has bandlimited waveforms.
-
-
-
-output of square wave directly from SSP.
-[[images/squarewave.png]]
-
-

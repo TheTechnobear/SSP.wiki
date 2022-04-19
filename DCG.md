@@ -14,6 +14,6 @@ DC voltage generator
 No inputs
 
 ## Outputs
-|Name | Desc| Scale|
+|Name | Desc|
 |---|---|---|
-|Output|Voltage| -5v to +5v|
+|Output|Voltage|
