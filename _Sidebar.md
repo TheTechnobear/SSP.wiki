@@ -9,4 +9,4 @@
 ## [[Hardware|Hardware]]
 ## [[Development|Development]]
 ## [[Getting Started|Getting Started]]
-## [[Voltages|Voltages]]
+## [[Tip's n Tricks|Tips n' Tricks]]
