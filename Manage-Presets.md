@@ -12,7 +12,7 @@ also if you share a preset, then another user can give it a completely different
 
 
 
-# Viewing name on a computer
+## Viewing name on a computer
 the only issue with using numbers, is we cannot see what a preset is called when looking at the sdcard.
 
 however, this can be overcome on mac/linux with a simple (ish) command.
