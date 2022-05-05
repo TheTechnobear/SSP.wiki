@@ -28,6 +28,6 @@ Quad State variable filter with High pass, low pass, bandpass , peak and notch o
 |---|---|
 |HP1-4|Highpass output|
 |BP1-4|Bandpass output|
-|LP1-4|Bandpass output|
+|LP1-4|Lowpass output|
 |PK1-4|Peak output|
 |NT1-4|Notch output|
