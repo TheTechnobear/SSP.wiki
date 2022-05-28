@@ -20,15 +20,15 @@ Step sequencer with (64) patterns
 ## Inputs
 |Name | Desc|
 |---|---|
-| StLen| Step length|
-| Tem| Tempo|
-| Clock| Clock input |
-| Begin| Reset to begin of pattern|
-| End| Reset to end of pattern ?|
-| Pos| Set positon within pattern|
-| P| Select pattern|
-| PLen| pattern length|
-| DivF| Division factor , for DivIn|
+| StLen | Step length|
+| Tem | Tempo|
+| Clock | Clock input |
+| Begin | Reset to begin of pattern|
+| End | Reset to end of pattern|
+| Pos | Set position within pattern|
+| P | Select pattern|
+| PLen | pattern length|
+| DivF | Division factor , for DivIn|
 | From | start of pattern position? |
 | Dir | Direction|
 | Start | Start sequencer |
@@ -41,22 +41,24 @@ Step sequencer with (64) patterns
 
 |Name | Desc|
 |---|---|
-| S | Step value|
+| S1-2 | Step value|
 | G1-2| Gate value |
 | L1-2| Last value on Gate|
 | Clk | Clock output|
 
 ## Buttons
-|IntClk| |
-|IntSyn| |
-|Tap| Tap Tempo|
-|Reset | reset pattern|
-|Begin | reset to start of pattern|
-|Copy | copy pattern|
-|Paste | paste pattern|
-|-PG/+PG | move between steps parameters|
-|G1 (64) | toggle gate 1|
-|G2 (64) | toggle gate 2|
+|Name | Desc|
+|---|---|
+| IntClk | use internal clock|
+| IntSyn | Sync to other STE|
+| Tap| Tap Tempo|
+| Reset | reset pattern|
+| Begin | reset to start of pattern|
+| Copy | copy pattern|
+| Paste | paste pattern|
+| -PG/+PG | move between steps parameters|
+| G1 (64) | toggle gate 1|
+| G2 (64) | toggle gate 2|
 
 
 ## Notes
