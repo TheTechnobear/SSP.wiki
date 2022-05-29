@@ -42,6 +42,7 @@ fix: this is fixed in the next SSP firmware updated (currently not released)
 
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.0.1 release
 * 1.0.0 early access release
 
