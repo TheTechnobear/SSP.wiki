@@ -107,6 +107,7 @@ separate trig and freeze to different cv inputs
 ssp preset now stores/loads vst parameters
 clicking encoder resets values
 note: you will loose presets, as these are now stored in the SSP preset
+* 2.0.0 release for new ssp image
 * 1.1.0 internal release only - code cleanup
 * 1.0.0 Initial Release 
 
