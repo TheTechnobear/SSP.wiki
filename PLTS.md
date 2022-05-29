@@ -75,6 +75,7 @@ this can be positive or negative (0 = no modulation).
 This is particular useful for percussive sounds, e.g. you can do a kick drums pitch env just by altering the FM modulation amount.
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.4.1 release - note input transpose
 * 1.4.0 early access release - midi learn
 * 1.3.1 release, re-write using new infra and ui
