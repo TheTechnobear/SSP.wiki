@@ -90,6 +90,7 @@ Using at other sample rates will lead to incorrect pitch, and possible other odd
 ( the only solution would be downsample/upsampling but this is sub-optimal on a platform such as the SSP)
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.4.1 release - note input transpose, fix pitch offset
 * 1.4.0 early access release - midi learn
 * 1.3.1 release, re-write using new infra and ui
