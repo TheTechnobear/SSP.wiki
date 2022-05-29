@@ -94,6 +94,7 @@ Using at other sample rates will lead to incorrect pitch, and possible other odd
 
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.4.1 release - note input transpose
 * 1.4.0 early access release - midi learn
 * 1.3.1 release, re-write using new infra and ui
@@ -107,7 +108,6 @@ separate trig and freeze to different cv inputs
 ssp preset now stores/loads vst parameters
 clicking encoder resets values
 note: you will loose presets, as these are now stored in the SSP preset
-* 2.0.0 release for new ssp image
 * 1.1.0 internal release only - code cleanup
 * 1.0.0 Initial Release 
 

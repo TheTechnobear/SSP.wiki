@@ -33,7 +33,7 @@ note: only the LATEST version of synthor is supported.
 * [[MTTR|MTTR]] - a module to create triggers from up to 8 midi notes 
 
 ## Mixing 
-* [[ATTN|ATTN]]- a very simple attenuator modulator with 16 inputs
+* [[ATTN|ATTN]]- simple attenuator modulator with 16 inputs
 * [[MMX4|MMX4]] - a matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
 * [[MSW8|MSW8]] - 8 in / 8 out switch matrix
 * [[PMIX|PMIX]] - performance mixer
@@ -42,5 +42,6 @@ note: only the LATEST version of synthor is supported.
 * [[DATA|DATA]] - oscilloscope and data analyser
 * [[SHQ|SHQ]] - sample and hold module with optional quantizer and tranposition
 * [[SWAT|SWAT]]- swiss army tool
+* [[VOST|VOST]]- voltage store, 10 banks of 16 voltages
 
 

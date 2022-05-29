@@ -4,7 +4,7 @@ use midi notes to create cv trigger with velocity
 
 ## Documentation
 Note: This is the primary page for documentation on this modules
-* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MTMI](https://github.com/TheTechnobear/SSP/wiki/MTMI)
+* Wiki - [https://github.com/TheTechnobear/SSP/wiki/MTTR](https://github.com/TheTechnobear/SSP/wiki/MTTR)
 * Forum - [https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear](https://forum.percussa.com/t/midi-tools-modules-by-thetechnobear)
 
 ## Developer: TheTechnobear
@@ -39,6 +39,7 @@ fix: this is fixed in the next SSP firmware updated (currently not released)
 
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.0.1 release
 * 1.0.0 early access release
 

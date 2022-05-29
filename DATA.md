@@ -84,6 +84,7 @@ for ease of use, the input signals are reflected to the output, this allows for 
 it should be noted, as with all SSP modules this may include a 1 buffer delay of the signal.
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.0.2 release, fix cents
 * 1.0.1 early access release - midi learn,
 * 1.0.0 early access release

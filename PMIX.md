@@ -79,6 +79,7 @@ DC mixing is possible, but vu-meters might be 'unexpected' ;)
 GAIN is pre-fader
 
 ## Change Log
+* 2.0.0 release for new ssp image
 * 1.4.1 release
 * 1.4.0 early access release - midi learn
 * 1.3.1 release, re-write using new infra and ui
