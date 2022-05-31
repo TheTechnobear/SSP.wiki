@@ -4,7 +4,7 @@ useful as an audio oscillator, or as (up to 4) lfo for modulating other modules.
 
 ## Documentation
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/WTO](https://github.com/TheTechnobear/SSP/wiki/PLY)
-* Forum - [https://forum.percussa.com/t/wavetable-oscillator](https://forum.percussa.com/t/polygon-oscillator)
+* Forum - [https://forum.percussa.com/t/polygon-oscillator](https://forum.percussa.com/t/polygon-oscillator)
 
 ## Parameters
 |Name | Desc|
