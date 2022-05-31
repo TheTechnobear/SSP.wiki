@@ -33,5 +33,11 @@ Please contribute to the improvement of this wiki....
 how? please check this topic :  [[Contributing to this wiki|Contributing]]
 
 
+# Documented version of SSP/technobear software
+For simplicity sake, this wiki will refer to the current released version of SSP (and technobear) software.
+this will include any betas/early access.
+IF something here does not appear to be the same as your install, please check you are on the latest available version.
+
+If it's still incorrect, please post on the [community wiki topic](https://forum.percussa.com/t/community-documentation-wiki), to see if perhaps the wiki page is out of date, or incorrect.
 
 
