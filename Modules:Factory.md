@@ -20,6 +20,7 @@ please consider contributing to this effort...
 * [[PMM|PMM]] - Physical Modelled Membrane
 * [[SAM|SAM]] - Eight track Sample Oscillator
 * [[WTO|WTO]] - Wavetable Oscillator
+* [[PLY|PLY]] - Polygon Oscillator
 
 ## Audio FX
 
