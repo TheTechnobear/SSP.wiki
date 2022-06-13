@@ -43,5 +43,7 @@ note: only the LATEST version of synthor is supported.
 * [[SHQ|SHQ]] - sample and hold module with optional quantizer and tranposition
 * [[SWAT|SWAT]]- swiss army tool
 * [[VOST|VOST]]- voltage store, 10 banks of 16 voltages
+* [[LOGI|LOGI]]- quad logic module
+* [[CLKD|CLKD]]- clock module with multiplier and divisions
 
 

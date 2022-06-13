@@ -35,10 +35,6 @@ the midi input device and channel is select in the system view (Left Shift+Right
 
 
 ## Limitations 
-changing presets : 
-the current SSP firmware, has a bug where it connects to the 'internal midi' device that is created when this module opens a midi device, this causes SSP to crash if you change presets.
-workaround: before switching presets, reconnect a physical midi device to the SSP or delete this module from the patch.
-fix: this is fixed in the next SSP firmware updated (currently not released) 
 
 
 ## Change Log
