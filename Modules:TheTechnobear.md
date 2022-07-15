@@ -47,7 +47,7 @@ EAP software is still under development/testing, and the source code is only mad
 * [[SHQ|SHQ]] - sample and hold module with optional quantizer and tranposition
 * [[SWAT|SWAT]]- swiss army tool
 * [[VOST|VOST]]- voltage store, 10 banks of 16 voltages
-* [[LOGI|LOGI]]- quad logic module (EAP) 
-* [[CLKD|CLKD]]- clock module with multiplier and divisions (EAP)
+* [[LOGI|LOGI]]- quad logic module
+* [[CLKD|CLKD]]- clock module with multiplier and divisions
 
 
