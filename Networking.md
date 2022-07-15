@@ -138,7 +138,7 @@ its possible others will work, but they may not... but given the above is about 
 
 
 
-## setup 
+## Setup 
 
 as a quick overview, we are going to need to change/add 3 files...
 ```
@@ -168,7 +168,6 @@ add the lines to the bottom, taking care to substitute the 'address' (ip) for on
 
 
 ```
-
 allow-hotplug wlan0
 iface wlan0 inet static
 address 192.168.0.151
@@ -263,7 +262,7 @@ you are looking for something like: (edited to remove stuff thats not relevant)
 
 some notes on this... 
 
-802.11 is wifi, so we can see it wants to start wifi
+802.11 is wifi, so we can see it wants to start wifi, 
 here im loading a usb wifi a chipset rt2870, so we can se that is detected and loaded.
 then the wlan0 shows it connected to my wifi network 
 
