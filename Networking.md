@@ -62,8 +62,11 @@ USB ethernet dongle.
 anything 'should' work, 
 
 for reference I use/tested with : ASIX AX88179 
+
 mine was UGREEN, something like
+
 [https://www.amazon.com/UGREEN-Network-Ethernet-Supports-Nintendo/dp/B00MYTSN18](https://www.amazon.com/UGREEN-Network-Ethernet-Supports-Nintendo/dp/B00MYTSN18)
+
 at only around $15, its simple and just works :) 
  
 ## Setup 
@@ -116,14 +119,15 @@ we can see its been given an address and then link status is 1 = connected :)
 ## Requirements 
 you have read/executed 'getting started' above ;) 
 
-USB Wifi dongle - **not** all with work, 
+USB Wifi dongle - **not** all with work.
+
 if you need to buy one Id recommend a cheap rPI dongle as this is what Ive used :) 
 
 something like:
+
 [https://www.amazon.com/LOTEKOO-150Mbps-Adapter-Wireless-Raspberry/dp/B06Y2HKT75](https://www.amazon.com/LOTEKOO-150Mbps-Adapter-Wireless-Raspberry/dp/B06Y2HKT75)
 
-easy to identify, as they are kind of unbranded with just the 802.11 on the top.
-based on the Ralink 5370 chipset.
+easy to identify, as they are kind of unbranded with just the 802.11 on the top, based on the Ralink 5370 chipset.
 
 its possible others will work, but they may not... but given the above is about $12, no brainer really ;) 
 
