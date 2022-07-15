@@ -4,3 +4,4 @@ a grab bag of topics that will help you get more from your SSP :)
 
 - [[Understanding Voltages|Voltages]]
 - [[Managing Presets|Manage Presets]]
+- [[Connecting SSP to your network|Networking]]
