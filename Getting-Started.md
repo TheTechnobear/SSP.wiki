@@ -15,18 +15,19 @@ there are TWO parts to the software
 
 - optionally, you can also install 3rd party plugins
 
-a) latest (beta)image
+a) latest image
 
 this replaces the entire SD Card with a new OS installation, and is needed before the SYNTHOR install
 it is a large update - many gigabytes, but happen less frequently.
 
-as of now, it is : [here](https://forum.percussa.com/t/update-29052022-superbooth-2022-beta-sd-card-image-gpu-accelerated-graphics-improved-performance-new-plugin-sdk-and-more)
+as of now, it is : [here](https://forum.percussa.com/t/update-13072022-superbooth-2022-sd-card-image-fixes-for-usb-audio-sample-rate-switching-asio-support)
 
 b) SYNTHOR updates
 
 these are very small, more frequent, and need to be install on the LATEST image (see above) 
 
-(currently, the above image is the latest version) 
+**currently**, the above image, also contains the latest version of SYNTHOR.
+
 
 
 c) 3rd party plugins
