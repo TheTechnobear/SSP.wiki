@@ -263,8 +263,10 @@ you are looking for something like: (edited to remove stuff thats not relevant)
 some notes on this... 
 
 802.11 is wifi, so we can see it wants to start wifi, 
-here im loading a usb wifi a chipset rt2870, so we can se that is detected and loaded.
+here im loading a usb wifi with rt2870 driver, so we can see that is detected and loaded.
 then the wlan0 shows it connected to my wifi network 
+
+you can get more info on what this rt2800 driver supports [here](https://wiki.debian.org/rt2800usb)
 
 yours may vary, but something similar is to be expected.
 
