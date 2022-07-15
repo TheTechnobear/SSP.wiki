@@ -188,6 +188,8 @@ network={
 }
 ```
 
+note: if you are editing files, so can't run wpa_passphrase... iirc, you can enter your 'plain text' password. see internet for details ;)
+
 
 
 thats it, reboot, and see if it works ;) 
