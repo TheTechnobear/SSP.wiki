@@ -1,7 +1,10 @@
 # Netwoking on the SSP
 
 This topic discusses how to connect your SSP to a network.
-MOST users do NOT need to have a network connection to the SSP, and in performance scenarios Id advise against (esp wifi).
+
+MOST users do NOT need to have a network connection to the SSP,
+In live performance scenarios Id advise against networking (esp wifi).
+
 however, its very useful copying files around, or changing seutps - and particularly useful for developers.
 
 # General info
@@ -25,6 +28,8 @@ the SSP is using Linux, so theres a lot of information on the internet about net
 so this will not be covered here.
 
 dhcp is not supported at this time.
+
+links for products below are not verified/endorsed, nor the link I used to order ... so just see them as examples ;) 
 
 
 
@@ -54,8 +59,12 @@ from here, we can edit files to put on your 'normal' network on ethernet and/or 
 you have read/executed 'getting started' above ;) 
 
 USB ethernet dongle.
-anything 'should' work, but for reference I use/tested with : 
+anything 'should' work, 
 
+for reference I use/tested with : ASIX AX88179 
+mine was UGREEN, something like
+[https://www.amazon.com/UGREEN-Network-Ethernet-Supports-Nintendo/dp/B00MYTSN18](https://www.amazon.com/UGREEN-Network-Ethernet-Supports-Nintendo/dp/B00MYTSN18)
+at only around $15, its simple and just works :) 
  
 ## Setup 
 so the default, is 192.168.1.6, this may not be suitable for your network,  but we can easily change this.
@@ -109,6 +118,15 @@ you have read/executed 'getting started' above ;)
 
 USB Wifi dongle - **not** all with work, 
 if you need to buy one Id recommend a cheap rPI dongle as this is what Ive used :) 
+
+something like:
+[https://www.amazon.com/LOTEKOO-150Mbps-Adapter-Wireless-Raspberry/dp/B06Y2HKT75](https://www.amazon.com/LOTEKOO-150Mbps-Adapter-Wireless-Raspberry/dp/B06Y2HKT75)
+
+easy to identify, as they are kind of unbranded with just the 802.11 on the top.
+based on the Ralink 5370 chipset.
+
+its possible others will work, but they may not... but given the above is about $12, no brainer really ;) 
+
 
 
 ## setup 
