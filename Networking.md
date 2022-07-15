@@ -35,8 +35,10 @@ links for products below are not verified/endorsed, nor the link I used to order
 
 
 # Getting started.
-there are two approaches to make the changes Im discussing below
+there are two approaches to make the changes Im discussing below:
+
 a) connect via ethernet using 192.168.1.6
+
 b) use a linux computer (or anything that can mount ALL partitions on the sdcard)
 
 
@@ -56,12 +58,13 @@ from here, we can edit files to put on your 'normal' network on ethernet and/or 
 
 
 ## Requirements 
-you have read/executed 'getting started' above ;) 
+you have read/executed 'getting started' 
+... so have a way to make the changes Im detailing below.
 
 USB ethernet dongle.
-anything 'should' work, 
 
-for reference I use/tested with : ASIX AX88179 
+any 'should' work.. but of course, there will be exceptions. 
+but for reference I use/tested with : ASIX AX88179 
 
 mine was UGREEN, something like
 
@@ -117,7 +120,9 @@ we can see its been given an address and then link status is 1 = connected :)
 # Wi-Fi
 
 ## Requirements 
-you have read/executed 'getting started' above ;) 
+you have read/executed 'getting started' 
+... so have a way to make the changes Im detailing below.
+(personally, Id advise getting an ethernet connection working first!) 
 
 USB Wifi dongle - **not** all with work.
 
