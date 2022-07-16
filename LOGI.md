@@ -1,8 +1,6 @@
 # logi - logic module
 a quad logic module
 
-**currently this is available as Early Access via ko-fi** 
-
 ## Documentation
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/LOGI](https://github.com/TheTechnobear/SSP/wiki/LOGI)

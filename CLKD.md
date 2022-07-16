@@ -2,8 +2,6 @@
 
 a dedicated clock module with clock division and multiplication
 
-**currently this is available as Early Access via ko-fi** 
-
 
 ## Documentation
 Note: This is the primary page for documentation on this modules

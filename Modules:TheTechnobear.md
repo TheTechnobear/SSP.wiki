@@ -26,18 +26,20 @@ EAP software is still under development/testing, and the source code is only mad
 
 
 ## Audio 
-* [[PLTS|PLTS]]  - an implementation of Mutable Instrument Plaits
-* [[CLDS|CLDS]] - an implementation of Mutable Instrument Clouds
-* [[RNGS|RNGS]] - an implementation of Mutable Instrument Rings
+* [[PLTS|PLTS]]  - implementation of Mutable Instrument Plaits
+* [[CLDS|CLDS]] - implementation of Mutable Instrument Clouds
+* [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
+* [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
+* [[DRUM|DRUM]] - synthesized drum kit for quick and simple to use percussive kit  (EAP)
 
 ## Midi
-* [[MTIN|MTMI]] - a midi input module, which allows you to select midi device
-* [[MTMO|MTMO]] - a midi monitor, see what midi the SSP is receiving 
-* [[MTOT|MTOT]] - a module to allow you to send note and cc out to other midi devices
-* [[MTTR|MTTR]] - a module to create triggers from up to 8 midi notes 
+* [[MTIN|MTMI]] - midi input module, which allows you to select midi device
+* [[MTMO|MTMO]] - midi monitor, see what midi the SSP is receiving 
+* [[MTOT|MTOT]] - midi output module to allow you to send note and cc out to other midi devices
+* [[MTTR|MTTR]] - create triggers from up to 8 midi notes 
 
 ## Mixing 
-* [[ATTN|ATTN]]- simple attenuator modulator with 16 inputs
+* [[ATTN|ATTN]] - simple attenuator modulator with 16 inputs
 * [[MMX4|MMX4]] - a matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
 * [[MSW8|MSW8]] - 8 in / 8 out switch matrix
 * [[PMIX|PMIX]] - performance mixer
@@ -45,9 +47,10 @@ EAP software is still under development/testing, and the source code is only mad
 ## Utility 
 * [[DATA|DATA]] - oscilloscope and data analyser
 * [[SHQ|SHQ]] - sample and hold module with optional quantizer and tranposition
-* [[SWAT|SWAT]]- swiss army tool
-* [[VOST|VOST]]- voltage store, 10 banks of 16 voltages
-* [[LOGI|LOGI]]- quad logic module
-* [[CLKD|CLKD]]- clock module with multiplier and divisions
+* [[SWAT|SWAT]] - swiss army tool
+* [[VOST|VOST]] - voltage store, 10 banks of 16 voltages
+* [[LOGI|LOGI]] - quad logic module
+* [[CLKD|CLKD]] - clock module with multiplier and divisions
+* [[COMP|COMP]] - simple stereo compressor with sidechain input (EAP)
 
 
