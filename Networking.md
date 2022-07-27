@@ -18,7 +18,7 @@ e.g.  `ssh root@192.168.1.6` , then enter 123456
 see gettings started below for more info on reconfiguring this... 
 
 
-Note: 
+## Note: USB port usages 
 you can usb **either** the left or right USB A port for ethernet and/or wifi dongles.
 the 'Percussa Quickstart Guide' is out of date, referring to older firmware.
 However, the left port is HiSpeed USB (so 480 Mpbs) whereas the right port is Full Speed, so limited to 12Mbps.
@@ -56,7 +56,6 @@ from here, we can edit files to put on your 'normal' network on ethernet and/or 
 
 
 # Ethernet
-
 
 ## Requirements 
 you have read/executed 'getting started' 
