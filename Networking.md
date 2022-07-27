@@ -136,6 +136,8 @@ easy to identify, as they are kind of unbranded with just the 802.11 on the top,
 
 its possible others will work, but they may not... but given the above is about $12, no brainer really ;) 
 
+Note the Wifi dongle should be inserted in the left USB port
+
 
 
 ## Setup 
@@ -161,7 +163,7 @@ SUBSYSTEM=="net", ACTION=="add", KERNEL=="wlan0", RUN+="/sbin/ifup wlan0"
 SUBSYSTEM=="net", ACTION=="remove", KERNEL=="wlan0", RUN+="/sbin/ifdown wlan0"
 ```
 
-edit the network interfaces file: `/etc/networking/interfaces`
+edit the network interfaces file: `/etc/network/interfaces`
 
 add the lines to the bottom, taking care to substitute the 'address' (ip) for one that is suitable for your wifi network.
 (and also the gateway should match)
