@@ -18,7 +18,8 @@ e.g.  `ssh root@192.168.1.6` , then enter 123456
 see gettings started below for more info on reconfiguring this... 
 
 
-
+Note: you can usb **either** the left of right USB A port for ethernet and/or wifi dongles.
+the 'Percussa Quickstart Guide' is out of date, referring to older firmware.
 
 
 # Disclaimer
@@ -30,8 +31,6 @@ so this will not be covered here.
 dhcp is not supported at this time.
 
 links for products below are not verified/endorsed, nor the link I used to order ... so just see them as examples ;) 
-
-
 
 
 # Getting started.
@@ -135,9 +134,6 @@ something like:
 easy to identify, as they are kind of unbranded with just the 802.11 on the top, based on the Ralink 5370 chipset.
 
 its possible others will work, but they may not... but given the above is about $12, no brainer really ;) 
-
-Note the Wifi dongle should be inserted in the left USB port
-
 
 
 ## Setup 
