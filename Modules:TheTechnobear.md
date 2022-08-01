@@ -26,11 +26,13 @@ EAP software is still under development/testing, and the source code is only mad
 
 
 ## Audio 
-* [[PLTS|PLTS]]  - implementation of Mutable Instrument Plaits
+* [[PLTS|PLTS]] - implementation of Mutable Instrument Plaits
 * [[CLDS|CLDS]] - implementation of Mutable Instrument Clouds
 * [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
-* [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
 * [[DRUM|DRUM]] - synthesized drum kit for quick and simple to use percussive kit  (EAP)
+* [[SRVB|SRVB]] - simple reverb  (EAP)
+* [[HARM|HARM]] - 16 band harmonic oscillaor (EAP)
+
 
 ## Midi
 * [[MTIN|MTMI]] - midi input module, which allows you to select midi device
@@ -40,17 +42,18 @@ EAP software is still under development/testing, and the source code is only mad
 
 ## Mixing 
 * [[ATTN|ATTN]] - simple attenuator modulator with 16 inputs
-* [[MMX4|MMX4]] - a matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
+* [[MMX4|MMX4]] - matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
 * [[MSW8|MSW8]] - 8 in / 8 out switch matrix
 * [[PMIX|PMIX]] - performance mixer
 
 ## Utility 
 * [[DATA|DATA]] - oscilloscope and data analyser
-* [[SHQ|SHQ]] - sample and hold module with optional quantizer and tranposition
+* [[SHQ|SHQ]]   - sample and hold module with optional quantizer and tranposition
 * [[SWAT|SWAT]] - swiss army tool
 * [[VOST|VOST]] - voltage store, 10 banks of 16 voltages
 * [[LOGI|LOGI]] - quad logic module
 * [[CLKD|CLKD]] - clock module with multiplier and divisions
 * [[COMP|COMP]] - simple stereo compressor with sidechain input (EAP)
+* [[CART|CART]] - cartesian sequencer (EAP)
 
 

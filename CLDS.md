@@ -1,4 +1,4 @@
-# PluginProcessor : Texture synthesizer
+# Clds : Texture synthesizer
 
 clds - an implementation of Mutable Instrument Clouds for the Percussa SSP.
 
@@ -114,8 +114,6 @@ note: you will loose presets, as these are now stored in the SSP preset
 
 
 ## Credits: 
-
-Percussa SSP - https://www.percussa.com/ 
 
 Mutable Instruments : https://mutable-instruments.net/
 Thanks to Emilie for sharing her code with the community.

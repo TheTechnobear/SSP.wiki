@@ -65,23 +65,9 @@ whereas no trigsync is useful as a traditional clock, where you compensate for s
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Tips
 every clock output is run independently, so if you want to syncronised them all, you should use reset to sync them.
 similarly you will want to sync external clocks using the reset output.
-
 
 
 ## Change Log
