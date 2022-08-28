@@ -25,20 +25,18 @@ EAP software is still under development/testing, and the source code is only mad
 
 
 
-## Audio 
+## Sound Generators 
 * [[PLTS|PLTS]] - implementation of Mutable Instrument Plaits
-* [[CLDS|CLDS]] - implementation of Mutable Instrument Clouds
 * [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
 * [[DRUM|DRUM]] - synthesized drum kit for quick and simple to use percussive kit  (EAP)
-* [[SRVB|SRVB]] - simple reverb  (EAP)
 * [[HARM|HARM]] - 16 band harmonic oscillaor (EAP)
 
+## Effects
+* [[CLDS|CLDS]] - implementation of Mutable Instrument Clouds
+* [[SRVB|SRVB]] - simple reverb  (EAP)
+* [[LDRF|LDRF]] - quad ladder filter (EAP)
+* [[DLYD|DLYD]] - multi tap delay (EAP)
 
-## Midi
-* [[MTIN|MTMI]] - midi input module, which allows you to select midi device
-* [[MTMO|MTMO]] - midi monitor, see what midi the SSP is receiving 
-* [[MTOT|MTOT]] - midi output module to allow you to send note and cc out to other midi devices
-* [[MTTR|MTTR]] - create triggers from up to 8 midi notes 
 
 ## Mixing 
 * [[ATTN|ATTN]] - simple attenuator modulator with 16 inputs
@@ -55,5 +53,11 @@ EAP software is still under development/testing, and the source code is only mad
 * [[CLKD|CLKD]] - clock module with multiplier and divisions
 * [[COMP|COMP]] - simple stereo compressor with sidechain input (EAP)
 * [[CART|CART]] - cartesian sequencer (EAP)
+* [[OMOD|OMOD]] - octo modulator (EAP)
 
+## Midi
+* [[MTIN|MTMI]] - midi input module, which allows you to select midi device
+* [[MTMO|MTMO]] - midi monitor, see what midi the SSP is receiving 
+* [[MTOT|MTOT]] - midi output module to allow you to send note and cc out to other midi devices
+* [[MTTR|MTTR]] - create triggers from up to 8 midi notes 
 
