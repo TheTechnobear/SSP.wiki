@@ -40,7 +40,10 @@ i2cdetect  -l
 
 you will see it.. i2c3 (!)  (do not use other i2c channels they are used  'internally') 
 
-Bert previously posted the pinouts [here](https://forum.percussa.com/t/i2c-raw-i-o-access/573/2?u=thetechnobear)
+Bert previously posted the pinouts [here](https://forum.percussa.com/t/i2c-raw-i-o-access/573/2)
+
+![](https://github.com/TheTechnobear/SSP/wiki/images/i2cgnd.png)
+
 
 ## Connection 
 VOLTAGE: 
