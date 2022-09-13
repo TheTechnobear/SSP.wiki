@@ -53,3 +53,5 @@ e.g. if you connect STE to two ENV (eg. G1/G2) , you cannot say which ENV you wi
 # tips
 
 TheTechnobear posted a detailed description of how and when to use BUS, you can find it [here](https://forum.percussa.com/t/bus-module-problem/970/2?u=thetechnobear)
+
+more info on [Using the BUS module](https://github.com/TheTechnobear/SSP/wiki/UsingBus)

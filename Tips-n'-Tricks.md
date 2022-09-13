@@ -6,3 +6,4 @@ a grab bag of topics that will help you get more from your SSP :)
 - [[Managing Presets|Manage Presets]]
 - [[Connecting SSP to your network|Networking]]
 - [[Handling Latency|Latency]]
+- [[Using BUS module|UsingBus]]
