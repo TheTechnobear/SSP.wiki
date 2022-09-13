@@ -7,3 +7,4 @@ a grab bag of topics that will help you get more from your SSP :)
 - [[Connecting SSP to your network|Networking]]
 - [[Handling Latency|Latency]]
 - [[Using BUS module|UsingBus]]
+- [[I2C on the SSP|i2c]]
