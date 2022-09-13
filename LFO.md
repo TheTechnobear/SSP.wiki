@@ -26,14 +26,14 @@ Oscillator (both LFO and Audio rate)
 ## Outputs
 |Name | Desc |
 |---|---|---|
-|Sn[1-24]|Sine wave |
-|Sw[1-24]|Sawtooth wave |
-|Sq[1-24]|Square wave |
-|Tr[1-24]|Triangle wave |
-|-Sn[1-24]|Sine wave, inverted |
-|-Sw[1-24]|Sawtooth wave, inverted |
-|-Sq[1-24]|Square wave, inverted |
-|-Tr[1-24]|Triangle wave, inverted |
+|Sn1-4|Sine wave |
+|Sw1-4|Sawtooth wave |
+|Sq1-4|Square wave |
+|Tr1-4|Triangle wave |
+|-Sn1-4|Sine wave, inverted |
+|-Sw1-4|Sawtooth wave, inverted |
+|-Sq1-4|Square wave, inverted |
+|-Tr1-4|Triangle wave, inverted |
 
 ## Notes
 Waveforms are NOT bandlimited this means they may alias at high frequencies.
