@@ -42,9 +42,10 @@ you will see it.. i2c3 (!)  (do not use other i2c channels they are used  'inter
 
 Bert previously posted the pinouts [here](https://forum.percussa.com/t/i2c-raw-i-o-access/573/2)
 
-<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2cgnd.png"  width=50% height=50%>
-<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2cvcca.png"  width=50% height=50%>
-![](https://github.com/TheTechnobear/SSP/wiki/images/i2cgnd.png)
+<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2cgnd.png"  width=20% height=20%>
+<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2cvcca.png"  width=20% height=20%>
+<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2cscl.png"  width=20% height=20%>
+<img src="https://github.com/TheTechnobear/SSP/wiki/images/i2csda.png"  width=20% height=20%>
 
 
 ## Connection 
