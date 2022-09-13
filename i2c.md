@@ -14,7 +14,7 @@ I have spoken to Bert/Percussa about this...
 in no uncertain terms, I was told, connecting to any pins directly on the SSP is at your own risk,  outside of warranty etc.
 
 
-### IMPORTANT NOTE 2: I take no responsibility, it your OWN RISK.
+### IMPORTANT NOTE 2: I take no responsibility for this info - it's your OWN RISK
 Im just a user... and also take no responsibility for this info.
 
 one reason Ive not posted anything about this, is I've not tried it yet... due to complications mentioned below.. again, its at your own risk... don't involve me ;) 
