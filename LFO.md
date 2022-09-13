@@ -14,9 +14,8 @@ Oscillator (both LFO and Audio rate)
 |Detune|Detune frequency|
 
 ## Inputs
-
 |Name | Desc|
-|---|---|---|
+|---|---|
 |Pitch|Pitch in v/oct, 0 = C5|
 |Freq|Frequency as hz|
 |Amp|Attenuation/amplification of signal|
@@ -24,8 +23,8 @@ Oscillator (both LFO and Audio rate)
 |Sync|Synchonize LFO with primary tempo|
 
 ## Outputs
-|Name | Desc |
-|---|---|---|
+|Name | Desc|
+|---|---|
 |Sn1-4|Sine wave |
 |Sw1-4|Sawtooth wave |
 |Sq1-4|Square wave |
