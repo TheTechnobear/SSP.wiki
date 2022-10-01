@@ -20,14 +20,15 @@ https://ko-fi.com/thetechnobear
 |PB Range|range of pitchbend in semis|
 
 ## Inputs
-none
-
-## Outputs
-|CV A-H|output CC signals|
+|Name | Desc|
 |---|---|
+|CV A-H|output CC signals|
 |V/Oct|pitch output v/oct included pitchbend|
 |Vel |velocity output|
 |Gate |gate output for note|
+
+## Outputs
+none
 
 
 ## General Usage 
