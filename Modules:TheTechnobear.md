@@ -28,14 +28,14 @@ EAP software is still under development/testing, and the source code is only mad
 ## Sound Generators 
 * [[PLTS|PLTS]] - implementation of Mutable Instrument Plaits
 * [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
-* [[DRUM|DRUM]] - synthesized drum kit for quick and simple to use percussive kit  (EAP)
-* [[HARM|HARM]] - 16 band harmonic oscillaor (EAP)
+* [[DRUM|DRUM]] - synthesized drum kit for quick and simple to use percussive kit
+* [[HARM|HARM]] - 16 band harmonic oscillaor
 
 ## Effects
 * [[CLDS|CLDS]] - implementation of Mutable Instrument Clouds
-* [[SRVB|SRVB]] - simple reverb  (EAP)
-* [[LDRF|LDRF]] - quad ladder filter (EAP)
-* [[DLYD|DLYD]] - multi tap delay (EAP)
+* [[SRVB|SRVB]] - simple reverb 
+* [[LDRF|LDRF]] - quad ladder filter 
+* [[DLYD|DLYD]] - multi tap delay
 
 
 ## Mixing 
@@ -51,9 +51,9 @@ EAP software is still under development/testing, and the source code is only mad
 * [[VOST|VOST]] - voltage store, 10 banks of 16 voltages
 * [[LOGI|LOGI]] - quad logic module
 * [[CLKD|CLKD]] - clock module with multiplier and divisions
-* [[COMP|COMP]] - simple stereo compressor with sidechain input (EAP)
-* [[CART|CART]] - cartesian sequencer (EAP)
-* [[OMOD|OMOD]] - octo modulator (EAP)
+* [[COMP|COMP]] - simple stereo compressor with sidechain input
+* [[CART|CART]] - cartesian sequencer
+* [[OMOD|OMOD]] - octo modulator
 
 ## Midi
 * [[MTIN|MTMI]] - midi input module, which allows you to select midi device
