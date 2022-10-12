@@ -11,7 +11,7 @@ notes:
 - this is a work in progress ;) 
 
 ## Installation
-All modules can be downloaded in a single download from here : [https://bit.ly/2JgSIrW](https://bit.ly/2JgSIrW)
+All modules can be downloaded in a single download from here : [https://bit.ly/3rN6823](https://bit.ly/3rN6823)
 
 then simply unzip, and copy the plugins to the plugins directory on your SSP SD Card.
 
