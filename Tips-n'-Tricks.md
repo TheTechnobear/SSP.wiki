@@ -8,3 +8,4 @@ a grab bag of topics that will help you get more from your SSP :)
 - [[Handling Latency|Latency]]
 - [[Using BUS module|UsingBus]]
 - [[I2C on the SSP|i2c]]
+- [[Calibration of IO|Calibration]]
