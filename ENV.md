@@ -48,7 +48,7 @@ ADSR Envelope
 ## Tip's n Tricks
 
 Loop defaults to ON, if you want a classic ENV, turn it off!
-Gr 1 to Gr 4 allows you to group envelopes.
+Gr 1 to Gr 4 allows you to group envelopes for common controls.
 
 
 ## Notes
