@@ -8,7 +8,7 @@ simple 4 track looper
 ## Documentation
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/LOOP](https://github.com/TheTechnobear/SSP/wiki/LOOP)
-* Forum - [https://forum.percussa.com/t/loop-by-thetechnobear](https://forum.percussa.com/t/comp-by-thetechnobear)
+* Forum - [https://forum.percussa.com/t/loop-by-thetechnobear](https://forum.percussa.com/t/loop-by-thetechnobear)
 
 
 ## Developer: TheTechnobear
