@@ -3,9 +3,6 @@
 synthesized drum kit for quick and simple to use percussive kit
 with analog and synthetic bass and snare and two hi hat variations all based on kits from MI Plaits
 
-**currently this is available as Early Access via ko-fi** 
-
-
 ## Documentation
 Note: This is the primary page for documentation on this modules
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/DRIM](https://github.com/TheTechnobear/SSP/wiki/DRUM)

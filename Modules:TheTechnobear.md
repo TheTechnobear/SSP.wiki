@@ -36,6 +36,7 @@ EAP software is still under development/testing, and the source code is only mad
 * [[SRVB|SRVB]] - simple reverb 
 * [[LDRF|LDRF]] - quad ladder filter 
 * [[DLYD|DLYD]] - multi tap delay
+* [[LOOP|LOOP]] - simple 4 track looper **EAP only**
 
 
 ## Mixing 
