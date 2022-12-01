@@ -49,7 +49,7 @@ For each layer (1-4)
 ## Outputs
 |Name | Desc|
 |---|---|
-|Sum| mix of all tracks|
+|Sum| mix of all layers|
 |Layer 1-4 | layer output 1-4|
 
 
@@ -64,11 +64,15 @@ Layer (1-4)
 |---|---|
 |Play|start/end playback|
 |Loop|Loop playback|
+|Load| Load wav file into layer|
+|Save| Save sample layer to wav file |
+
 
 ## General Usage 
 
 This looper features 4 (mono) layers (or tracks, if you please :)).
-Each layer has full independent control, and size.
+Each layer has full independent control, and size etc.
+A layer can be loaded from a file, or can be recorded live.
 Recording is done via one input, as will recording into the 'active layer'.
 This layer is chosen via the LYR+/- buttons, and has a grey border around it.
 
@@ -76,19 +80,22 @@ To record, the user should select recording mode with the REC key, then press Re
 (the active layer can still be changed)
 
 
-
-
-
-
-
+Note: current layer size is (pretty arbitarily) limited to 3 mins.
+(assuming SSP has that memory to spare!)
 
 
 
 ## Tips
 
+### Loading/ Saving
+may cause audio disturbances.
+
+note: currently entire file is loaded, and then chopped to max layer time, so dont use large files ;) 
+
+
 ### Layer Size
 layer size is the maximum size.
-changing will clear the buffer, and may cause audio disturbances.
+changing may cause audio disturbances.
 for dynamic control, you should use the begin/end playback.
 
 ### Rate 

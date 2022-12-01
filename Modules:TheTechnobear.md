@@ -37,6 +37,7 @@ EAP software is still under development/testing, and the source code is only mad
 * [[LDRF|LDRF]] - quad ladder filter 
 * [[DLYD|DLYD]] - multi tap delay
 * [[LOOP|LOOP]] - simple 4 track looper **EAP only**
+* [[GRA4|GRA4]] - 4 track granulator **EAP only**
 
 
 ## Mixing 
