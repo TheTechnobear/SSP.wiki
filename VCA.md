@@ -1,5 +1,6 @@
 ## Overview 
 A Quad voltage control amplifier.
+this is a **linear** quad vca, modelled on the Doepfer A-135, 
 
 ## Documentation
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/VCA](https://github.com/TheTechnobear/SSP/wiki/VCA)
