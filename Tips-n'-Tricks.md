@@ -8,5 +8,6 @@ a grab bag of topics that will help you get more from your SSP :)
 - [[Handling Latency|Latency]]
 - [[Using BUS module|UsingBus]]
 - [[I2C on the SSP|i2c]]
+- [[Using Midi|UsingMidi]]
 - [[Calibration of IO|Calibration]]
 - [[RNBO Tips n' Tricks|RNBO-tips-n-tricks]]

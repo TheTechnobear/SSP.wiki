@@ -13,18 +13,34 @@ This WIKI will become most valuable if YOU help improve it, so please see the Co
 discussions about this WIKI can be found on [this topic on the official forum](https://forum.percussa.com/t/community-documentation-wiki)
 
 
-# Resources 
+# How to use this WIKI
+
+This WIKI is categorised, each category you can acces from the 'menu' on the right.
+
+Most are self explanatory...
+
+Examples : 
+
+if you are after reference informatiom about each module see : 
+
+[[Factory Modules|Modules:Factory]]
+[[TheTechnobear Modules|Modules:TheTechnobear]]
+
+
+The [[Tip's n Tricks|Tips n' Tricks]] is an important section, 
+as it covers a **variety** of topics.. covering patching techniques, and also things like 'workarounds'.
+
+tip: its worth reading thru these once, just to know 'whats there', as you are likely to need this at some point !
+
+
+
+
+
+# Other Resources 
 
 Percussa Website : [https://www.percussa.com](https://www.percussa.com)
 
 Percussa Community Forum: [https://forum.percussa.com](https://forum.percussa.com)
-
-
-# Module Documentation
-
-[[Factory Modules|Modules:Factory]]
-
-[[TheTechnobear Modules|Modules:TheTechnobear]]
 
 # Contributing
 
@@ -34,7 +50,7 @@ how? please check this topic :  [[Contributing to this wiki|Contributing]]
 
 
 # Documented version of SSP/technobear software
-For simplicity sake, this wiki will refer to the current released version of SSP (and technobear) software.
+For simplicity sake, this wiki will refer to the current released version of SSP (and TheTechnobear) software.
 this will include any betas/early access.
 IF something here does not appear to be the same as your install, please check you are on the latest available version.
 
