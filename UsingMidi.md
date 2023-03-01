@@ -137,7 +137,7 @@ all TheTechnobear's modules have midi support.
 primiarly this is for MIDI Learn.
 but some modules may support direct note/voicing,or other features.
 
-there are also some midi modules, [[MTIMI]],  [[MTMO]], [[MTTR]]
+there are also some midi modules, [[MTMI]],  [[MTMO]], [[MTTR]]
 
 the main advantage of using TheTechnobear's implementation are:
 
