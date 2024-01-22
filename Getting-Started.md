@@ -66,6 +66,9 @@ clear the patch, do it again ...
 
 clear the patch, do it again without watching the video/reading text ;) 
 
+seriously, get familiar with this process.. and you'll find patching a LOT of fun on the SSP.
+and if you don't get familiar enough , and it will just be frustrating
+
 
 ## connection example 1
 a) add INP
