@@ -52,10 +52,19 @@ It can be a bit daunting for newcomers how to patch, but it's very quick once yo
 as a quick introduction, I'll walkthrough the quick patch I do in my SSP video, which you can find [here](https://www.youtube.com/watch?v=MPiuhXVJLOI&t=138s) on you tube.
 
 in my video, Im taking a my hardware RINGS module, and feeding it into the SSP which is running my version of clouds (CLDS.
-here Im going to walkthough the example... remember YouTube allows you to slow down video too !.
+here Im going to walkthough the example...as you will see in video, you can become VERY quick when you get used to the process
 
-as you will see in video, you can become VERY quick when you get used to the process
+note: this walkthrough may seem a bit 'long' , but its not, just detailed
+with practice, you could do all the following in less than 30 seconds ! 
 
+the best way to learn is: 
+create this patch on your SSP by following thru with the video 
+slow down video in YouTube, and pause as you do each step.
+READ the walkthrough below as it has some troubleshooting hints.
+
+clear the patch, do it again ... 
+
+clear the patch, do it again without watching the video/reading text ;) 
 
 
 ## connection example 1
