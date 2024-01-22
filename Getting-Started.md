@@ -62,6 +62,9 @@ create this patch on your SSP by following thru with the video
 slow down video in YouTube, and pause as you do each step.
 READ the walkthrough below as it has some troubleshooting hints.
 
+
+( you could use DLY if you dont have CLDS installed.. or just install my modules 😆 ) 
+
 clear the patch, do it again ... 
 
 clear the patch, do it again without watching the video/reading text ;) 
