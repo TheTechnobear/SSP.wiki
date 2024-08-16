@@ -63,24 +63,35 @@ whilst there is VDDA for 3.3v , it is NOT designed to have a large current draw.
 so dont start powering off of it.
 
 
-note: this is a low level interface, it is NOT designed for 'users' to mess with.
+SCL/SDL:
+I am not sure there is a pull-up resistor on these lines, so you will likely need to add one.
+(untested / unverified)
+
+
+general note: 
+this is a low level interface, it is NOT designed for 'users' to mess with, rather developers of modules.
 the I2C pins interface directly to the SoC/CPU... without protection, so its easy to cause damage.
 
 
 
 ## Software
-there is currently no 'support' for I2C in software, this means you would need to write a 'module' to access the I2C data, and decide what it should do.
-this should not be too tricky (assuming you are a developer)
+there is currently no 'support' for I2C in software, this means you would need to write a 'module' to access the I2C data, and decide what it should do - this should not be too tricky (assuming you are a developer).
 
+whilst it'd be possible to have a generic i2c module for something simple (e.g controllers).
+but for many, more complex modules that you'd connect via i2c would need specific code, that would code the 'protocol' the module uses over i2c.
 ----
+
+
+below are just some of my thoughts about using i2c. how i might approach it, and also complications.
 
 
 # Complications 
 aka why have I (@thetechnobear) not tried it yet ;) 
 
-k, I should state one reason Ive not tried... is I don't really have a module that would make use of i2c currently... and the complications below, are kind of 'off putting' to make that 'investment'.
+k, I should state one reason Ive not tried - is I don't really have a module that would make use of i2c currently.also given complications below, its kind of 'off putting' to make that 'investment'.
 
-i.e. if I had an ER301, id probably try... but buying one at $$$$, then risking damage to both it and the SSP is kind of not compelling...
+
+i.e. if I had an ER301, id probably try,  but buying one at $$$$, then risking damage to both it and the SSP is kind of not compelling.
 
 (however, I do have some other possibly use-cases... just need to decide if they are 'worth the risk')
 
@@ -101,12 +112,12 @@ the SSP is a MASTER on an i2c bus.
 traditionally, you can only have ONE master on an i2c bus.
 and you'll find many SoC based modules expect to be the master.
  
-there are various ways around this... but if you already have a master its not going to be plug n' play.
+there are various ways around this. but if you already have a master its not going to be plug n' play.
 
-you could either use a master-slave bridge, e.g. I considered a teensy...
+you could either use a master-slave bridge, e.g. I considered a teensy
 or see if you can get multi master to work
+but thats added complication.
 
-d) 
 
 
 
