@@ -9,6 +9,8 @@ note: its in the second part, the SSP usage is identical.
 
 ## XMX Beta
 
+[trax xmx beta](https://www.dropbox.com/scl/fi/1pqakqn4s50r1sng969vj/traxhost_xmx.zip?rlkey=8saflus74nyhpigcv4291h80q&st=bck37uil&dl=0)
+
 note: this does NOT include the TB Plugin you must install this first 
 
 important note: 
