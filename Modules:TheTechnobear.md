@@ -44,26 +44,31 @@ EAP software is still under development/testing, and the source code is only mad
 * [[SRVB|SRVB]] - simple reverb 
 * [[LDRF|LDRF]] - quad ladder filter 
 * [[DLYD|DLYD]] - multi tap delay
-* [[LOOP|LOOP]] - simple 4 track looper **EAP only**
-* [[GRA4|GRA4]] - 4 track granulator **EAP only**
+* [[LOOP|LOOP]] - simple 4 track looper
+* [[GRA4|GRA4]] - 4 track granulator 
 
 
 ## Mixing 
 * [[ATTN|ATTN]] - simple attenuator modulator with 16 inputs
 * [[MMX4|MMX4]] - matrix mixer with 4 stereo inputs and 4 stereo outputs, controllable via cv
 * [[MSW8|MSW8]] - 8 in / 8 out switch matrix
-* [[PMIX|PMIX]] - performance mixer
+* [[PMIX|PMIX]] - performance mixer (SSP only)
+* [[PVCA|PVCA]] - panning quad stereo vca with gain and pan
 
 ## Utility 
 * [[DATA|DATA]] - oscilloscope and data analyser
 * [[SHQ|SHQ]]   - sample and hold module with optional quantizer and tranposition
-* [[SWAT|SWAT]] - swiss army tool
+* [[SWAT|SWAT]] - swiss army tool (SSP only)
 * [[VOST|VOST]] - voltage store, 10 banks of 16 voltages
 * [[LOGI|LOGI]] - quad logic module
 * [[CLKD|CLKD]] - clock module with multiplier and divisions
 * [[COMP|COMP]] - simple stereo compressor with sidechain input
 * [[CART|CART]] - cartesian sequencer
 * [[OMOD|OMOD]] - octo modulator
+* [[TRAX|TRAX]] - Trax (XMX standlone, SSP as module) 
+* [[DUAL|DUAL]] - two modules loaded into one module (SSP only)  
+
+
 
 ## Midi
 * [[MTIN|MTMI]] - midi input module, which allows you to select midi device
