@@ -6,6 +6,7 @@
 ## [[TheTechnobear|Modules:TheTechnobear]]
 
 # Other
+## [[Trax|Trax]]
 ## [[Hardware|Hardware]]
 ## [[Development|Development]]
 ## [[Getting Started|Getting Started]]
