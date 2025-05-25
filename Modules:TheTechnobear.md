@@ -23,7 +23,7 @@ note: only the LATEST version of SYNTHOR is supported, some modules may be EAP o
 [tbplugins xmx beta](https://www.dropbox.com/scl/fi/kx3yiyydwn661yc5yb60p/tb_plugins_xmx.zip?rlkey=vmvfzjijmbi27taqw07779ak1&st=mmtxw422&dl=0)
 
 ### SSP
-[tbplugins ssp beta including trax](https://www.dropbox.com/scl/fi/y6ity0lo4jcc5u3hhthyz/tb_plugins_ssp.zip?rlkey=shwop8wy2c1z0d5tnvctdacnb&st=pxaob7eb&dl=0)
+[tbplugins ssp beta including trax](https://www.dropbox.com/scl/fi/xwf9rp9rq5xzz93yy2f63/tb_plugins_ssp.zip?rlkey=z6o4l1c40v6aplq3plq6fs31c&st=jysw0vs0&dl=0)
 
 ## Early Access Program(aka EAP)
 some of the modules below may only available via Early Access on my ko-fi page, see [this post](https://github.com/TheTechnobear/SSP/wiki/TB-Early-Access-Program) for details.
