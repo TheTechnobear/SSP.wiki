@@ -11,19 +11,20 @@ notes:
 - this is a work in progress ;) 
 
 ## Installation
-All modules can be downloaded in a single download from here : [https://bit.ly/3rN6823](https://bit.ly/3rN6823)
+All modules can be downloaded in a single download from here :
 
-then simply unzip, and copy the plugins to the plugins directory on your SSP SD Card.
+### XMX
+[tbplugins for xmx](https://www.dropbox.com/scl/fi/kx3yiyydwn661yc5yb60p/tb_plugins_xmx.zip?rlkey=vmvfzjijmbi27taqw07779ak1&st=mmtxw422&dl=0)
+
+### SSP
+[tbplugins for ssp](https://www.dropbox.com/scl/fi/04qf32fzs1bzitxlu4tol/tb_plugins_ssp.zip?rlkey=a4ipq0kambpb2opk85d3kcgoi&st=7xxn0id2&dl=0)
+
+
+then unzip, and copy the plugins to the plugins directory on your SSP SD Card.
 
 note: only the LATEST version of SYNTHOR is supported, some modules may be EAP only.
 
-## Beta Release
 
-### XMX
-[tbplugins xmx beta 1](https://www.dropbox.com/scl/fi/kx3yiyydwn661yc5yb60p/tb_plugins_xmx.zip?rlkey=vmvfzjijmbi27taqw07779ak1&st=mmtxw422&dl=0)
-
-### SSP
-[tbplugins ssp beta 5 / rc 2 including trax](https://www.dropbox.com/scl/fi/04qf32fzs1bzitxlu4tol/tb_plugins_ssp.zip?rlkey=a4ipq0kambpb2opk85d3kcgoi&st=7xxn0id2&dl=0)
 
 ## Early Access Program(aka EAP)
 some of the modules below may only available via Early Access on my ko-fi page, see [this post](https://github.com/TheTechnobear/SSP/wiki/TB-Early-Access-Program) for details.
