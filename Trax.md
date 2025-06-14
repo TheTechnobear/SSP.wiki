@@ -40,7 +40,7 @@ button layout:
 note: there are failsafes, e.g. if you press a button without an application or the applications is removed, then it will default to SYNTHOR
 
 
-## SSP Beta
+## SSP
 currently, Trax is supported as a synthor plugin on the SSP, and is included TB plugins release.
 
 I discuss this on my [dev blog](https://forum.percussa.com/t/thetechnobears-ssp-xmx-development/941/405?u=thetechnobear)
