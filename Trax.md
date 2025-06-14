@@ -13,7 +13,7 @@ note: its in the second part, the SSP usage is identical.
 
 note: this does NOT include the TB Plugin you must install this first 
 
-**important note: **
+**important note:**
 READ the how to install before attempting to install, it must be follow precisely.
 failure to do so, may make your XMX unable to boot, and you will need to rewrite the sdcard using the factory image
 
