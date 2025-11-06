@@ -15,14 +15,19 @@ All modules can be downloaded in a single download from here :
 
 ### XMX
 [tbplugins for xmx](https://www.dropbox.com/scl/fi/kx3yiyydwn661yc5yb60p/tb_plugins_xmx.zip?rlkey=vmvfzjijmbi27taqw07779ak1&st=mmtxw422&dl=0)
+then unzip, and copy the plugins to the plugins directory on your XMX SD Card.
+
+note: only the LATEST version of SYNTHOR is supported, some modules may be EAP only.
 
 ### SSP
 [tbplugins for ssp](https://www.dropbox.com/scl/fi/04qf32fzs1bzitxlu4tol/tb_plugins_ssp.zip?rlkey=a4ipq0kambpb2opk85d3kcgoi&st=7xxn0id2&dl=0)
-
-
 then unzip, and copy the plugins to the plugins directory on your SSP SD Card.
 
-note: only the LATEST version of SYNTHOR is supported, some modules may be EAP only.
+note: for the SSP, due to a toolchain issue, use must use my 'unofficial Synthor' release, found within the above zip file.
+if you do not do this, then the plugins will crash when you attempt to open the UI.
+
+
+
 
 
 
