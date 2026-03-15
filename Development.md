@@ -54,6 +54,5 @@ if you choose to use the GPL (Free) route, make sure you understand the implicat
 its beyond the scope here, to cover all these details.
 
 # Background
-It may be useful to understand how the SSP firmware/OS has changed over time, and also the move away from VST hosting to a custom SDK, see [[this topic|devhistory.md]]
-
+It may be useful to understand how the SSP firmware/OS has changed over time, and also the move away from VST hosting to a custom SDK, see [[devhistory|devhistory]]
 
