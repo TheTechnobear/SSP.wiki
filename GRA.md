@@ -86,7 +86,6 @@ auto-resizing code for GUI components <br>
 added code to draw granular window while being modulated <br>
 new pan randomization parameter/code while supporting manual pan setting as well <br>
 new code to support both mono and stereo input depending on how many signals are patched. Also support for stereo output of course. <br>
-speed up granular drawing code <br>
 
 Current list of granular modulation inputs:
 |Name | Desc|
