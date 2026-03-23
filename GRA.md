@@ -4,7 +4,8 @@ stereo granular oscillator , include live recording
 ## Documentation
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/GRA](https://github.com/TheTechnobear/SSP/wiki/GRA)
 * Forum - [https://forum.percussa.com/t/granular-module](https://forum.percussa.com/t/granular-module)
-* Forum - [https://forum.percussa.com/t/update-12032019-new-recorder-phase-distortion-fx-parameters-live-granular-lfo-wto-env-updates-macro-module-preset-collection-bugfixes-walkthrough-video/567]
+* Forum - [https://forum.percussa.com/t/update-12032019-new-recorder-phase-distortion-fx-parameters-live-granular-lfo-wto-env-updates-macro-module-preset-collection-bugfixes-walkthrough-video/567](https://forum.percussa.com/t/update-12032019-new-recorder-phase-distortion-fx-parameters-live-granular-lfo-wto-env-updates-macro-module-preset-collection-bugfixes-walkthrough-video/567)
+
 
 # Parameters
 |Name | Desc|
