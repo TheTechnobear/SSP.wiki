@@ -87,26 +87,28 @@ added code to draw granular window while being modulated
 new pan randomization parameter/code while supporting manual pan setting as well
 new code to support both mono and stereo input depending on how many signals are patched. Also support for stereo output of course.
 speed up granular drawing code
-Current list of granular modulation inputs:
 
-| Pitch | pitch of grains |
-| Start | start of grain selection window |
-| Len | length of grain selection window |
-| Freq | freq modulation input |
-| Amp | amplitude modulation input f |
-| In1 | live signal left input |
-| RGate | gate input for start/stop recording |
-| GrF | grain trigger frequency |
-| GrDur | grain duration |
-| NrGr | max number of grains allowed |
-| Rand | randomization of grain duration/pitch |
-| Dub | overdubbing factor for live input |
-| Blend | dry/wet mix between live input and granular output |
-| Pan | panning control for grains |
-| In2 | live signal right input |
-| PanRand | randomization of pan position of grains |
-| Text | input for modulating grain window selection |
-| Trig | manual trigger input for grains |
+Current list of granular modulation inputs:
+|Name | Desc|
+|---|---|
+| Pitch | pitch of grains|
+| Start | start of grain selection window|
+| Len | length of grain selection window|
+| Freq | freq modulation input|
+| Amp | amplitude modulation input f|
+| In1 | live signal left input|
+| RGate | gate input for start/stop recording|
+| GrF | grain trigger frequency|
+| GrDur | grain duration|
+| NrGr | max number of grains allowed|
+| Rand | randomization of grain duration/pitch|
+| Dub | overdubbing factor for live input|
+| Blend | dry/wet mix between live input and granular output|
+| Pan | panning control for grains|
+| In2 | live signal right input|
+| PanRand | randomization of pan position of grains|
+| Text | input for modulating grain window selection|
+| Trig | manual trigger input for grains|
 
 Current list of granular parameters:
 
