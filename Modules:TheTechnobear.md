@@ -77,7 +77,7 @@ EAP software is still under development/testing, and the source code is only mad
 
 
 ## Midi
-* [[MTIN|MTMI]] - midi input module, which allows you to select midi device
+* [[MTIN|MTIN]] - midi input module, which allows you to select midi device
 * [[MTMO|MTMO]] - midi monitor, see what midi the SSP is receiving 
 * [[MTOT|MTOT]] - midi output module to allow you to send note and cc out to other midi devices
 * [[MTTR|MTTR]] - create triggers from up to 8 midi notes 

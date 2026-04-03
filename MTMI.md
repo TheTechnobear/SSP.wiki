@@ -27,11 +27,17 @@ none
 |V/Oct|pitch output v/oct included pitchbend|
 |Vel |velocity output|
 |Gate |gate output for note|
+|Clock| midi clock output, if clock is active|
+|Start| midi transport start , if transport is active|
+|Continue| midi transport continue , if transport is active|
+|Stop| midi transport stop, if transport is active|
 
 ## Buttons
 |Name | Desc|
 |---|---|
 |Slew CC|Slew aka smooth CC changes|
+|Clock|Output clock trig|
+|Trans|Output transport trigs, see above|
 
 
 ## General Usage 
@@ -70,6 +76,7 @@ not the first note.
 
 
 ## Change Log
+* v260403 add clock and transport
 * 2.0.0 release for new ssp image
 * 1.0.1 release
 * 1.0.0 early access release

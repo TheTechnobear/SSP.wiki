@@ -17,7 +17,7 @@ https://ko-fi.com/thetechnobear
 ## Parameters
 |Name | Desc|
 |---|---|
-|Clock| Clock source: Internal, Clk In, Midi| 
+|Clock| Clock source: Internal, Clk In, Midi In, Int Midi| 
 |Clk Div| Clock **input** division| 
 |Int BPM| BPM for **internal** clock only| 
 |Midi PPQN| PPQN for **midi** clock only| 
@@ -25,6 +25,7 @@ https://ko-fi.com/thetechnobear
 |Run/Stop| Run or stop clock|
 |Reset| Reset clock|
 |TrigSync| syncronise trigs with clock|
+|M. Trans| use transport from midi page|
 
 
 ## Inputs
@@ -63,7 +64,7 @@ therefore trigsync is useful as a conventional division module, or unstable cloc
 whereas no trigsync is useful as a traditional clock, where you compensate for slight variations in clock pulses.
 (really this should only be the case with midi, but is possible in other scenarios) 
 
-
+Internal Midi is the midi page access via LS+RS, set the midi input device
 
 ## Tips
 every clock output is run independently, so if you want to syncronised them all, you should use reset to sync them.
@@ -71,6 +72,7 @@ similarly you will want to sync external clocks using the reset output.
 
 
 ## Change Log
+* 260303 Internal Midi and midi transport support
 * 1.0.1 early access release
 
 
