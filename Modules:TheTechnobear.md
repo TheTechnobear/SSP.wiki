@@ -20,7 +20,7 @@ then unzip, and copy the plugins to the plugins directory on your XMX SD Card.
 note: only the LATEST version of SYNTHOR is supported, some modules may be EAP only.
 
 ### SSP
-[tbplugins for ssp](https://www.dropbox.com/scl/fi/capsynu3abx8sgv1vlfdc/tb_plugins_ssp.zip?rlkey=ugl76aezebrofneypeucy8bkz&st=9gfsgotb&dl=0)
+[tbplugins for ssp](https://www.dropbox.com/scl/fi/5wamtemrn4qkf7lxt6sk4/tb_plugins_ssp.zip?rlkey=sql3n7n21v7f0o4ecnc5hfmpr&st=3vhxqk44&dl=0)
 then unzip, and copy the plugins to the plugins directory on your SSP SD Card.
 
 note: for the SSP, due to a toolchain issue, use must use my 'unofficial Synthor' release, found within the above zip file.
