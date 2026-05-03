@@ -71,7 +71,7 @@ EAP software is still under development/testing, and the source code is only mad
 * [[COMP|COMP]] - simple stereo compressor with sidechain input
 * [[CART|CART]] - cartesian sequencer
 * [[OMOD|OMOD]] - octo modulator
-* [[TRAX|TRAX]] - Trax, virtual modular in a module (XMX standlone, SSP as module) 
+* [[TRAX|TRAX]] - Trax, virtual modular in a module, also see [[TraxHost|TraxHost]]
 * [[DUAL|DUAL]] - two modules loaded into one module (SSP only)  
 
 

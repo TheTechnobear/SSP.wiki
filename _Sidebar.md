@@ -5,6 +5,9 @@
 ## [[Factory|Modules:Factory]]
 ## [[TheTechnobear|Modules:TheTechnobear]]
 
+# Other Apps
+## [[TheTechnobear|Standalone:TheTechnobear]]
+
 # Other
 ## [[Trax|Trax]]
 ## [[Hardware|Hardware]]

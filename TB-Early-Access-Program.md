@@ -1,7 +1,8 @@
 # Background
-I (currently) release all my SSP software for free, and under open source, despite the considerable amount of time and effort I put into developing this software - I enjoy doing this as a way to give back to the community.
+I (currently) release all my XMX/SSP software for free, and under open source, despite the considerable amount of time and effort I put into developing this software - I enjoy doing this as a way to give back to the community.
 
-I do however, accept donations via [ko-fi](https://ko-fi.com/thetechnobear), as many expressed interest in supporting and encouraging me ... and in doing so, I found myself really appreciating that some where taking that extra little effort to thank me for the work I was doing... at a time when clicking a 'like button' is really so easy, it doesn't really mean much.
+I do however, accept donations via [ko-fi](https://ko-fi.com/thetechnobear), as many expressed interest in supporting and encouraging me ... 
+and in doing so, I found myself really appreciating that some where taking that extra little effort to thank me for the work I was doing.
 
 anyway, I decided I wanted to give something back to these generous souls... so I introduced the 'early access program'.
 
