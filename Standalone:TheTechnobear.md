@@ -15,30 +15,20 @@ I distribute all applications as one bundle, so that everything can be preconfig
 
 
 
-
-
 Always download from THIS page as the link, may vary over time.
-### XMX
+#### XMX
 [tbapps for xmx]() - Coming Soon - in EAP
-### SSP
+#### SSP
 [tbapps for ssp]() - Coming Soon - in EAP
-
 
 
 
 Instructions are included within the zip file, it is important you follow esp. for the first installation.
 It's a very simple process, copy files and rename a couple - but its has to be done correctly!
 
-### note: TB Plugins
+#### note: TB Plugins
 To ensure, that these apps can work out of the box for new users, I include a copy of tbplugins from time of release.
 however, it may be TB plugins is has been updated since release, you can always update these at any time, see [[TB Modules|Modules:TheTechnobear]]
-
-## Early Access Program(aka EAP)
-some of the apps below may only available via Early Access on my ko-fi page, see [this post](https://github.com/TheTechnobear/SSP/wiki/TB-Early-Access-Program) for details.
-
-The link to EAP software is posted exclusively on ko-fi to current supporters using a dedicated link.
-EAP software is still under development/testing, and the source code is only made available on public release.
-
 
 
 ## App selection
@@ -52,3 +42,12 @@ PercCmd is therefore (the essential) app we used to make this possible.
 * [[TraxHost|TraxHost]] - a Percussa Plugin host, used by Trax - but can be used for any plugin 
 * [[ER-301|ER-301]] - a port / adaptation of the [Orthogonal Devices ER-301](https://www.orthogonaldevices.com/er-301.html) open source firmware 
 
+
+
+
+
+### Early Access Program(aka EAP)
+some of the apps below may only available via Early Access on my ko-fi page, see [this post](https://github.com/TheTechnobear/SSP/wiki/TB-Early-Access-Program) for details.
+
+The link to EAP software is posted exclusively on ko-fi to current supporters using a dedicated link.
+EAP software is still under development/testing, and the source code is only made available on public release.
