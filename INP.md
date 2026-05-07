@@ -1,5 +1,5 @@
 # Overview 
-Input allow for input of both audio and cv signal from both the physical jacks and over usb
+Input allows for input of both audio and cv signals from both the physical jacks and over usb
 
 ## Documentation
 * Wiki - [https://github.com/TheTechnobear/SSP/wiki/INP](https://github.com/TheTechnobear/SSP/wiki/INP)
