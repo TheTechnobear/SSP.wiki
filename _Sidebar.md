@@ -8,11 +8,11 @@
 # Apps
 ## [[Overview TBApps|Standalone:TheTechnobear]]
 ## [[PercCmd|PercCmd]]
+## [[Trax|Trax]]
 ## [[TraxHost|TraxHost]]
 ## [[ER-301|ER-301]]
 
 # Other
-## [[Trax|Trax]]
 ## [[Hardware|Hardware]]
 ## [[Development|Development]]
 ## [[Getting Started|Getting Started]]

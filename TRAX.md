@@ -18,18 +18,8 @@ at this time, it functions identically in both scenarios.
 the reason, the XMX cannot run trax as a plugin, is simply beause there are not enough button gestures, 
 to work nicely within synthor. its not a technical limitaton.
 
-
-## Trax standalone for XMX 
-This will be replaced by TB Apps when it is released..
-
-[trax xmx](https://www.dropbox.com/scl/fi/1pqakqn4s50r1sng969vj/traxhost_xmx.zip?rlkey=8saflus74nyhpigcv4291h80q&st=bck37uil&dl=0)
-note: this does NOT include the TB Plugin you must install this first 
-
-**important note:**
-READ the how to install before attempting to install, it must be follow precisely.
-failure to do so, may make your XMX unable to boot, and you will need to rewrite the sdcard using the factory image
-
-
+## Dependancy / Install
+as a standalone app, this is installed as part of TB Apps, you will NEED to have [[PercCmd|PercCmd]] to use it.
 
 ## Usage
 
