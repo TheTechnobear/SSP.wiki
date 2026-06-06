@@ -5,8 +5,11 @@
 ## [[Factory|Modules:Factory]]
 ## [[TheTechnobear|Modules:TheTechnobear]]
 
-# Other Apps
-## [[TheTechnobear|Standalone:TheTechnobear]]
+# Apps
+## [[Overview TBApps|Standalone:TheTechnobear]]
+## [[PercCmd|PercCmd]]
+## [[TraxHost|TraxHost]]
+## [[ER-301|ER-301]]
 
 # Other
 ## [[Trax|Trax]]

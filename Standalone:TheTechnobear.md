@@ -16,9 +16,9 @@ I distribute all applications as one bundle, so that everything can be preconfig
 
 Always download from THIS page as the link, may vary over time.
 #### XMX
-[tbapps for xmx](https://www.dropbox.com/scl/fi/fttvlk1plp2thkltsyrpb/tbapps_xmx.zip?rlkey=qia4g7ozwopc862grchvjanxh&st=4tkwrqvy&dl=0)
+[tbapps for xmx](https://www.dropbox.com/scl/fi/fttvlk1plp2thkltsyrpb/tbapps_xmx.zip?rlkey=qia4g7ozwopc862grchvjanxh&st=9716r35w&dl=0)
 #### SSP
-[tbapps for ssp](https://www.dropbox.com/scl/fi/97x81ckdhiet6ylc0vl6s/tbapps_ssp.zip?rlkey=s0yamb7ghdtodiwp4fqfhycw4&st=xm3qbyyf&dl=0)
+[tbapps for ssp](https://www.dropbox.com/scl/fi/97x81ckdhiet6ylc0vl6s/tbapps_ssp.zip?rlkey=s0yamb7ghdtodiwp4fqfhycw4&st=2zetgftl&dl=0)
 
 
 

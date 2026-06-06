@@ -4,6 +4,9 @@
 ## Dependancy / Install
 this is now installed via the TB Apps, you will NEED to have [[PercCmd|PercCmd]] to use it.
 
+## Updating
+after initial install you can simply replace TraxHost if its a small update
+
 ## History and Why?
 
 When I was creating Trax, I wanted to create a standalone applicaton for the XMX, 

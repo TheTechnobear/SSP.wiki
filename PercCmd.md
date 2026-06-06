@@ -25,7 +25,11 @@ Wouldn't it be nice, if when the SSP/XMX boots up , you could select an app to r
 That's what PercCmd is! 
 
 
-note: installation is NOT covered here, please refer to the installation guide included in TB Apps zip file
+# Installation 
+please refer to the installation guide included in TB Apps zip file
+
+# Upgrade
+after initial install, you can update PercCmd
 
 # How to use?
 
