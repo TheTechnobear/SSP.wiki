@@ -65,12 +65,11 @@ presets are useful as they also eliminate all the axis/buttons that are not real
 
 
 Controllers tested:
-PS5 Dualsense - working, preset file available [here](https://github.com/TheTechnobear/SSP/wiki/ps5-dualsense.json)
-PS4 Dualshock - working 
-PS3 Dualshock - does not work (needs driver support)
-Xbox (one?) - does not work, older may work.
-
-Other generic controllers, have worked for me.
+- PS5 Dualsense - working, preset file available [here](https://github.com/TheTechnobear/SSP/wiki/ps5-dualsense.json)
+- PS4 Dualshock - working 
+- PS3 Dualshock - does not work (needs driver support)
+- Xbox (one?) - does not work, older may work.
+- Other generic controllers, have worked for me.
 
 known issue:
 I've have seen occasions where a 'working' controller does not get recognised, refresh + disconnecting can work.
