@@ -38,7 +38,6 @@ The link to EAP software is posted exclusively on ko-fi to current supporters us
 EAP software is still under development/testing, and the source code is only made available on public release.
 
 
-
 ## Sound Generators 
 * [[PLTS|PLTS]] - implementation of Mutable Instrument Plaits
 * [[RNGS|RNGS]] - implementation of Mutable Instrument Rings
@@ -52,6 +51,7 @@ EAP software is still under development/testing, and the source code is only mad
 * [[DLYD|DLYD]] - multi tap delay
 * [[LOOP|LOOP]] - simple 4 track looper
 * [[GRA4|GRA4]] - 4 track granulator 
+* [[COMP|COMP]] - simple stereo compressor with sidechain input
 
 
 ## Mixing 
@@ -60,21 +60,24 @@ EAP software is still under development/testing, and the source code is only mad
 * [[MSW8|MSW8]] - 8 in / 8 out switch matrix
 * [[PMIX|PMIX]] - performance mixer (SSP only)
 * [[PVCA|PVCA]] - panning quad stereo vca with gain and pan
+* [[VECT|VECT]] - vector, a vector panner to position signal in a cartisian space
 
-## Utility 
-* [[DATA|DATA]] - oscilloscope and data analyser
+## Modulation / Processing
 * [[SHQ|SHQ]]   - sample and hold module with optional quantizer and tranposition
-* [[SWAT|SWAT]] - swiss army tool (SSP only)
 * [[VOST|VOST]] - voltage store, 10 banks of 16 voltages
 * [[LOGI|LOGI]] - quad logic module
 * [[CLKD|CLKD]] - clock module with multiplier and divisions
-* [[COMP|COMP]] - simple stereo compressor with sidechain input
+* [[ORBT|ORBT]] - orbit, polar -> cartisian convertion, also see VECT
+
+## Utility 
+* [[DATA|DATA]] - oscilloscope and data analyser
+* [[SWAT|SWAT]] - swiss army tool (SSP only)
 * [[CART|CART]] - cartesian sequencer
 * [[OMOD|OMOD]] - octo modulator
 * [[TRAX|TRAX]] - Trax, virtual modular in a module, also see [[TraxHost|TraxHost]]
 * [[DUAL|DUAL]] - two modules loaded into one module (SSP only)  
-
-
+* [[LINK|LINK]] - Ableon link interface 
+* [[JOYS|JOYS]] - game controller interface (currently SSP only)
 
 ## Midi
 * [[MTIN|MTIN]] - midi input module, which allows you to select midi device

@@ -1,0 +1,33 @@
+{
+  "name": "PS5 DualSense",
+  "match": {
+    "name": "Sony Interactive Entertainment DualSense Wireless Controller"
+  },
+  "axes": [
+    { "code": 0,  "name": "Left Stick X","scale":2.0,"offset":-1.0 },
+    { "code": 1,  "name": "Left Stick Y","scale":2.0,"offset":1.0,"invert": true },
+    { "code": 2,  "name": "Right Stick X","scale":2.0,"offset":-1.0 },
+    { "code": 5,  "name": "Right Stick Y", "scale":2.0,"offset":1.0,"invert": true },
+    { "code": 3,  "name": "L2 Trigger" },
+    { "code": 4,  "name": "R2 Trigger" },
+    { "code": 16, "name": "D-Pad X" },
+    { "code": 17, "name": "D-Pad Y","invert":true }
+  ],
+  "buttons": [
+    { "code": 304, "name": "Square" },
+    { "code": 305, "name": "Cross" }, 
+    { "code": 306, "name": "Circle" },
+    { "code": 307, "name": "Triangle" },
+    { "code": 308, "name": "L2" },
+    { "code": 309, "name": "R2" },
+    { "code": 310, "name": "L1" },
+    { "code": 311, "name": "R1" },
+    { "code": 312, "name": "Option" },
+    { "code": 313, "name": "Mode" }, 
+    { "code": 314, "name": "LS" },
+    { "code": 315, "name": "RS" },
+    { "code": 316, "name": "PS Button" },
+    { "code": 317, "name": "Touchpad" },
+    { "code": 318, "name": "Mute" }
+  ]
+}
