@@ -38,26 +38,9 @@ what is important to realise here (and where confusion might arise) is internall
 --------------
 
 ## what's this used for?
- 
-### a) patch design #1 - bigger patches
-we can only patch between objects on the same network page, so we can us a BUS to send audio/cv from a module on page 1 to page 16
 
-### b) patch design #2 - organisation
-we might want to group the functionality of a patch 'logically'
-e.g, put a number of modules together in a page (block of 8) ( e.g. page 1) for an oscillator voice.
-and then put our FX/ master output on page 15/16.
-
-theres a few benefits to this, partly patch readability, but also allowing you too quick/easily rearrange things.
-(it'd be awesome if one day, we could copy pages within a patch, or between patches!)
-
-### c) patch design #3 - mixing
-so if we design using (b) , we might have a couple of different voices (say page #1 and page #2) which go to a common fx change (page #16) via a BUS (e.g. bus #1) , and they are mixing into the same bus #1
-
-but we could now easily change this so that page 2 uses a different fx change.
-just create the new fx change on page #15, with a new bus, src'd from bus #2, and switch the voice on page #2 to use bus#2
-
-d) overcome limitations for linking objects.
-a single module connected to two objects, will connect to same inputs on each.
+### a) overcome limitations for linking modules.
+a single module connected to two different instances of the same module, will connect to same inputs on each.
 this is a bit tricky to explain... as its not that common....
 
 imagine a MIDI connected to **two** LFO modules. 
@@ -78,5 +61,24 @@ BUS:out2 -> ENV:gate
 ENV:out -> LFO(2):amp
 
 the reason this works, is because midi is now sending to two different inputs. (bus:in1 and bus:in2) 
+
+ 
+### b) patch design #1 - bigger patches
+we can only patch between objects on the same network page, so we can us a BUS to send audio/cv from a module on page 1 to page 16
+
+### c) patch design #2 - organisation
+we might want to group the functionality of a patch 'logically'
+e.g, put a number of modules together in a page (block of 8) ( e.g. page 1) for an oscillator voice.
+and then put our FX/ master output on page 15/16.
+
+theres a few benefits to this, partly patch readability, but also allowing you too quick/easily rearrange things.
+(it'd be awesome if one day, we could copy pages within a patch, or between patches!)
+
+### c) patch design #3 - mixing
+so if we design using (c) , we might have a couple of different voices (say page #1 and page #2) which go to a common fx change (page #16) via a BUS (e.g. bus #1) , and they are mixing into the same bus #1
+
+but we could now easily change this so that page 2 uses a different fx change.
+just create the new fx change on page #15, with a new bus, src'd from bus #2, and switch the voice on page #2 to use bus#2
+
 
 
