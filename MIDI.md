@@ -30,10 +30,7 @@ Midi input module
 |Start| transport start|
 |Stop| transport stop|
 |Cont| transport continue|
-
-
-
-| CCA-H| CC values, CC number according to parameter,see above|
+| CCA-H | CC values, CC number according to parameter, see above|
 
 
 ## Buttons
