@@ -29,8 +29,8 @@ you must have installed TBApps already, because we need the PercCmd launcher
 
 1. Download the relevant version
 [Orca SSP](https://www.dropbox.com/scl/fi/vrpex8l6ayonfan5atqoz/orca_ssp.zip?rlkey=690o3r7fh45euhppnqvignzcg&st=pcp7jout&dl=0)
-[Orca XMX](https://www.dropbox.com/scl/fi/au37v4j1u16k3p7jppfl3/orca_xmx.zip?rlkey=8d8g2n7gg2xckhg94908gqj07&st=erunctos&dl=0)
 
+Orca XMX - on-hold/removed, whilst testing, Ive found an issue with XMX term support, so not possible at this time
 
 3. Mount the SD card from your SSP / XMX on your computer
 
