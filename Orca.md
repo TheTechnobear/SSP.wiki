@@ -6,9 +6,13 @@ Hundred Rabbit's description
 Orca is an esoteric programming language and live editor designed to quickly create procedural sequencers. Every letter of the alphabet is an operation, lowercase letters execute on *bang*, and uppercase letters execute each frame.
 
 you can find find lots of details on how to use etc 
+
+https://wiki.xxiivv.com/site/orca.html
+
+note: this is a port of Orca-C, so some info is here too:
+
 https://github.com/hundredrabbits/Orca-c/blob/master/README.md
 
-note: this is a port of Orca-C
 
 ## Status
 Experimntal :) 
